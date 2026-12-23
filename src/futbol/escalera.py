@@ -15,8 +15,10 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from . import conteos, datos, desarrollo, metricas, modelos
+from . import conteos, datos, desarrollo, gbm, metricas, modelos
 from .conteos import ConfigConteo
+from .gbm import ConfigGBM
+from .modelos import ConfigElo
 
 MERCADOS = {"1x2": "Quién gana (1X2)", "goles": "Más/menos 2,5 goles", "ambos_marcan": "Ambos marcan",
             "corners": "Córners", "tarjetas": "Tarjetas"}
@@ -27,6 +29,12 @@ SIGMAS_GOLES, SIGMAS_TOTALES = (0.15, 0.25, 0.40), (0.05, 0.10, 0.20)
 POISSON = [ConfigConteo(None, s) for s in SIGMAS_GOLES]
 DIXON_COLES = [ConfigConteo(v, s) for v in (180, 365, 730, 1460) for s in SIGMAS_GOLES]
 TOTAL = [ConfigConteo(v, s) for v in (365, 730, 1460) for s in SIGMAS_TOTALES]
+# Ganadores de las fases 3 y 4: de ellos salen los insumos de gradient boosting (punto 22).
+ELO_ELEGIDO = ConfigElo(10, 65, True, 0.1)
+ELEGIDOS = {"1x2": ("dixon_coles", ConfigConteo(365, 0.40)), "goles": ("dixon_coles", ConfigConteo(365, 0.15)),
+            "ambos_marcan": ("dixon_coles", ConfigConteo(730, 0.15)),
+            "corners": ("total_nb", ConfigConteo(365, 0.10)), "tarjetas": ("total_poisson", ConfigConteo(365, 0.20))}
+GBM = [(h, d) for h in (4, 8) for d in (False, True)]          # hojas, parte del peldaño anterior
 PELDANOS = {"elo": "1. Elo", "poisson": "2a. Poisson", "dixon_coles": "2b. Dixon-Coles",
             "total_poisson": "3. Poisson del total", "total_nb": "3. Binomial negativa",
             "gbm": "4. Gradient boosting"}
@@ -66,11 +74,39 @@ def _tabla(p: np.ndarray, q: np.ndarray, indice: pd.Index) -> pd.DataFrame:
     return r
 
 
-def _huella() -> str:
+def pronosticar_elegido(t: pd.DataFrame, mercado: str) -> pd.DataFrame:
+    """El campeón de la fase 4 en ese mercado."""
+    peldano, c = ELEGIDOS[mercado]
+    if mercado in GOLES:
+        return pronosticar_goles(t, c, True)[mercado]
+    return pronosticar_total(t, mercado, c)[peldano]
+
+
+def insumos_gbm(t: pd.DataFrame, mercado: str, anterior: pd.DataFrame) -> pd.DataFrame:
+    y = observado(t, mercado)
+    if mercado == "1x2":
+        reciente = pd.DataFrame({c: (y == i).astype(float) for i, c in enumerate(modelos.CLASES)})
+    else:
+        reciente = y.to_frame("si")
+    previos = [modelos.diferencias_elo(t, ELO_ELEGIDO).rename("elo"), anterior.iloc[:, 1:].add_prefix("anterior_")]
+    tt = con_tarjetas(t)
+    for m, conteo in (("1x2", "goles"), ("corners", "corners"), ("tarjetas", "tarjetas")):
+        e = conteos.esperanzas(tt, f"{conteo}_l", f"{conteo}_v", ELEGIDOS[m][1], "rho" if m == "1x2" else "alfa")
+        previos.append(e[["l", "v"]].add_prefix(f"esperanza_{conteo}_"))
+    return gbm.insumos(t, reciente, pd.concat(previos, axis=1))
+
+
+def pronosticar_gbm(t: pd.DataFrame, mercado: str, hojas: int, desde_anterior: bool,
+                    arboles: tuple[int, ...] = gbm.ARBOLES) -> dict[int, pd.DataFrame]:
+    anterior = pronosticar_elegido(t, mercado)
+    return gbm.pronosticar(t, insumos_gbm(t, mercado, anterior), observado(t, mercado), anterior, hojas,
+                           desde_anterior, datos.particion()["semilla"], arboles)
+
+
+def _huella(tipo: str) -> str:
     h = hashlib.sha256()
-    for f in ("conteos.py", "datos.py", "modelos.py", "gbm.py"):
-        r = Path(__file__).with_name(f)
-        h.update(r.read_bytes() if r.exists() else b"")
+    for f in ("conteos.py", "datos.py", "modelos.py", *(("gbm.py",) if tipo == "gbm" else ())):
+        h.update(Path(__file__).with_name(f).read_bytes())
     for f in ("particion.json", "lineas.json", "equipos.csv"):
         h.update((datos.CONFIG / f).read_bytes())
     return h.hexdigest()[:16]
@@ -78,7 +114,7 @@ def _huella() -> str:
 
 def _calcular(tarea: tuple) -> dict[str, pd.DataFrame]:
     tipo, *resto = tarea
-    archivo = CACHE / f"{_huella()}-{hashlib.sha256(repr(tarea).encode()).hexdigest()[:16]}.pkl"
+    archivo = CACHE / f"{_huella(tipo)}-{hashlib.sha256(repr(tarea).encode()).hexdigest()[:16]}.pkl"
     if archivo.exists():
         return pd.read_pickle(archivo)
     t = datos.cargar_desarrollo()
@@ -86,6 +122,8 @@ def _calcular(tarea: tuple) -> dict[str, pd.DataFrame]:
         r = {"1x2": modelos.elo_1x2(t, resto[0])}
     elif tipo in ("poisson", "dixon_coles"):
         r = pronosticar_goles(t, resto[0], tipo == "dixon_coles")
+    elif tipo == "gbm":
+        r = {ConfigGBM(resto[1], resto[2], n).nombre: p for n, p in pronosticar_gbm(t, *resto).items()}
     else:
         r = pronosticar_total(t, resto[0], resto[1])
     archivo.parent.mkdir(parents=True, exist_ok=True)
@@ -96,11 +134,15 @@ def _calcular(tarea: tuple) -> dict[str, pd.DataFrame]:
 def candidatos() -> dict[str, dict[str, list[tuple[str, pd.DataFrame]]]]:
     """mercado -> peldaño -> [(nombre de la configuración, pronósticos)]"""
     tareas = ([("elo", c) for c in desarrollo.REJILLA] + [("poisson", c) for c in POISSON]
-              + [("dixon_coles", c) for c in DIXON_COLES] + [("total", m, c) for m in TOTALES for c in TOTAL])
+              + [("dixon_coles", c) for c in DIXON_COLES] + [("total", m, c) for m in TOTALES for c in TOTAL]
+              + [("gbm", m, h, d) for m in MERCADOS for h, d in GBM])
     with ProcessPoolExecutor(2) as ex:
         hechos = list(ex.map(_calcular, tareas))
     r: dict = {m: {} for m in MERCADOS}
     for tarea, salida in zip(tareas, hechos):
+        if tarea[0] == "gbm":
+            r[tarea[1]].setdefault("gbm", []).extend(salida.items())
+            continue
         nombre = tarea[-1].nombre
         for clave, p in salida.items():
             mercado, peldano = (tarea[1], clave) if tarea[0] == "total" else (clave, tarea[0])

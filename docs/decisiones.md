@@ -70,3 +70,23 @@ Cambios y precisiones posteriores al cierre del protocolo, con fecha y motivo.
     Poisson y luego binomial negativa.
 21. **Actualización semanal:** los modelos de conteo se reestiman cada lunes, así que un partido del sábado no
     ve lo jugado el miércoles anterior. Elo sí lo ve. Lo manda el protocolo y va en contra de los conteos.
+
+## 23-dic-2026 (fase 5, escrito antes de correr la rejilla)
+
+22. **Gradient boosting: 8 configuraciones por mercado.** Hojas en {4, 8}; árboles en {60, 150}; y dos
+    puntos de partida: desde cero, o desde el pronóstico del peldaño anterior para aprender solo lo que
+    falta. Lo demás queda fijo en `futbol.gbm` (tasa 0,06; 100 partidos por hoja como mínimo; 50 % de los
+    insumos y 70 % de los partidos por árbol; L2 de 10).
+23. **Una sola variante, sin cuotas.** El protocolo preveía otra con cuotas previas a T, pero la fase 0 no
+    encontró cuotas con fecha válida. La altitud tampoco entra: no hay una fuente en el proyecto.
+24. **Insumos**, todos de días anteriores: la diferencia de Elo, las esperanzas y el pronóstico de los
+    ganadores de la fase 4, promedios de los últimos 5 y 20 partidos de cada equipo (goles, tiros, tiros al
+    arco, córners, tarjetas y puntos, a favor y en contra), descanso, partidos jugados, si es ascendido, el
+    mes, la liga y la frecuencia del evento en la liga durante el último año.
+25. **Entrena desde 2008-09**, la primera temporada con pronósticos de los peldaños anteriores, con las cinco
+    ligas juntas y cada lunes.
+26. **Calibración posterior:** pendiente y sesgo por clase, reestimados cada lunes con los pronósticos
+    anteriores del propio modelo. Empieza cuando hay 500; antes se publica sin calibrar.
+27. **Referencia descriptiva:** la frecuencia de la liga en los últimos 365 días. No es rival ni cambia
+    ningún veredicto; muestra cuánto de la mejora viene de usar datos recientes y no de conocer a los
+    equipos. Se agregó **después** de ver la fase 4.
