@@ -32,3 +32,20 @@ Cambios y precisiones posteriores al cierre del protocolo, con fecha y motivo.
    mínimo y no involucra a los equipos del partido pronosticado, que no juegan dos días seguidos.
 10. **Los nombres de equipos** se leyeron también de las temporadas de prueba, para tener la identidad
     completa. Un calendario no es un resultado.
+
+## 23-dic-2026 (fases 2 y 3, escrito antes de correr la rejilla)
+
+11. **Diebold-Mariano:** la corrección de Harvey-Leybourne-Newbold se usa con horizonte 1, que da el
+    factor raíz((n − 1)/n), y t de Student con n − 1 grados. n es el número de fechas.
+12. **Rejilla de Elo: 16 configuraciones**, lista cerrada (`futbol.desarrollo.REJILLA`):
+    - 12 con ventaja de local de 65 puntos: K en {10, 20, 30}, pesar las goleadas {no, sí} y regresión
+      entre temporadas en {0,1; 0,3};
+    - 4 con K = 20 y regresión 0,3: ventaja de local en {40, 90} y pesar las goleadas {no, sí}.
+
+    Gana la de menor log loss promedio en 2009-10 a 2023-24, con las cinco ligas juntas. Se publican todas.
+13. **Peso de las goleadas:** 1 hasta un gol de diferencia, 1,5 con dos y (11 + d)/8 con tres o más.
+14. **Ascendidos:** el que no tiene historia entra con el promedio de cómo terminaron su primer año los
+    ascendidos anteriores. El que vuelve conserva su valoración, acercada a ese promedio con la misma
+    regresión. En 2007-08 no hay ascendidos previos y se usa la media de la liga.
+15. **Logística ordenada:** por liga, reestimada cada lunes con todo lo anterior salvo la primera
+    temporada, en la que todos parten del mismo valor. La valoración sí se actualiza tras cada fecha.
