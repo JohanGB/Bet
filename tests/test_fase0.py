@@ -81,6 +81,13 @@ def test_cuenta_marcadores_sin_la_tabla_ni_la_copa():
     assert col.contar_marcadores(PAGINA) == 2
 
 
+def test_colombia_no_trae_las_temporadas_de_prueba():
+    n = {a: col.contar_marcadores(next((CRUDO / "rsssf").glob(f"col{a}_*.html")).read_text("latin-1"))
+         for a in col.ANIOS}
+    assert sum(n[a] >= 400 for a in range(2017, 2025)) == 7  # 2020 fue más corta, por la pandemia
+    assert n[2025] == 4 and n[2026] == 14
+
+
 @pytest.fixture
 def servidor():
     class M(http.server.BaseHTTPRequestHandler):

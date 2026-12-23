@@ -18,6 +18,6 @@ Cambios y precisiones posteriores al cierre del protocolo, con fecha y motivo.
    sin estadísticas. En Verona–Roma (19-sep-2020) vale el 0-0 de la cancha.
 5. **Roma–Juventus (2-mar-2015)** no trae tarjetas: sale solo de ese mercado.
 6. **Árbitro fuera** de los modelos (solo Inglaterra lo trae completo).
-7. **Colombia queda pendiente** de descargar RSSSF, con la regla de entrada ya escrita en
-   `docs/fase0_datos.md`. Córners y tarjetas de Colombia quedan fuera: no hay fuente gratuita y
-   permitida.
+7. **Colombia no entra.** Se descargó RSSSF (2017 a 2026) y se aplicó la regla escrita antes: faltan
+   los partidos de las dos temporadas de prueba (4 de 2025 y 14 de 2026). Córners y tarjetas ya
+   estaban fuera: no hay fuente gratuita y permitida. El proyecto sigue con las cinco ligas europeas.
