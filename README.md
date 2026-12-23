@@ -7,6 +7,8 @@ protocolo escrito antes de ver resultados. **No es asesoría de apuestas.**
 - [Fase 0: fuentes, cobertura y rival](docs/fase0_datos.md)
 - [Fase 1: tabla de partidos y candado](docs/fase1_datos.md)
 - [Fase 3: bases y Elo en desarrollo](reports/desarrollo_fase3.md)
+- [Fases 4 y 5: escalera de modelos en desarrollo](reports/desarrollo_escalera.md)
+- [Prerregistro de la prueba final](docs/prerregistro.md) (propuesta, sin aprobar)
 - [Estado](docs/estado.md)
 
 ```
@@ -15,6 +17,7 @@ python -m pytest -q
 python -m fase0.cobertura
 python -m fase0.contraste
 PYTHONPATH=src python -m futbol.desarrollo   # unos 3 minutos
+PYTHONPATH=src python -m futbol.escalera     # más de una hora la primera vez
 ```
 
 Datos: [football-datasets](https://github.com/datasets/football-datasets) (PDDL 1.0, con origen en

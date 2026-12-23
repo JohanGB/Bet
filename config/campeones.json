@@ -1,0 +1,40 @@
+{
+ "1x2": {
+  "peldano": "gbm",
+  "config": {
+   "hojas": 4,
+   "desde_anterior": true,
+   "arboles": 60
+  }
+ },
+ "goles": {
+  "peldano": "gbm",
+  "config": {
+   "hojas": 4,
+   "desde_anterior": true,
+   "arboles": 60
+  }
+ },
+ "ambos_marcan": {
+  "peldano": "dixon_coles",
+  "config": {
+   "vida": 730,
+   "sigma": 0.15
+  }
+ },
+ "corners": {
+  "peldano": "total_nb",
+  "config": {
+   "vida": 365,
+   "sigma": 0.1
+  }
+ },
+ "tarjetas": {
+  "peldano": "gbm",
+  "config": {
+   "hojas": 4,
+   "desde_anterior": true,
+   "arboles": 150
+  }
+ }
+}

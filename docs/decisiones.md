@@ -49,3 +49,52 @@ Cambios y precisiones posteriores al cierre del protocolo, con fecha y motivo.
     regresión. En 2007-08 no hay ascendidos previos y se usa la media de la liga.
 15. **Logística ordenada:** por liga, reestimada cada lunes con todo lo anterior salvo la primera
     temporada, en la que todos parten del mismo valor. La valoración sí se actualiza tras cada fecha.
+
+## 23-dic-2026 (fase 4, escrito antes de correr la rejilla)
+
+16. **Rejillas cerradas** (`futbol.escalera`). Sigma es la desviación del previo sobre ataque y defensa.
+    - 2a, Poisson: sin ponderar por tiempo; sigma en {0,15; 0,25; 0,40}. 3 configuraciones.
+    - 2b, Dixon-Coles: vida media en {180, 365, 730, 1460} días y las mismas sigmas. 12.
+    - 3, córners y tarjetas: vida media en {365, 730, 1460} días y sigma en {0,05; 0,10; 0,20}, con
+      Poisson y con binomial negativa. 18 por mercado.
+
+    En cada mercado gana la configuración de menor log loss, y se publican todas.
+17. **Dixon-Coles en dos pasos:** primero las esperanzas y luego la corrección de marcadores bajos, con las
+    esperanzas fijas. Es una aproximación a estimarlo todo junto.
+18. **La dispersión se estima sobre el total** de córners o tarjetas, no por equipo. Así recoge también que
+    los conteos de los dos equipos suben o bajan juntos. Si no hay sobredispersión, queda Poisson.
+19. **Ascendidos:** su previo se centra en el promedio de los ascendidos anteriores al cerrar su primer año.
+    Hasta que jueguen en la temporada, entran con ese promedio.
+20. **Comparaciones:** contra B0, Holm entre los peldaños del mercado. Cada peldaño se compara además con el
+    último que haya avanzado, con p < 0,05. El orden es el del protocolo; en córners y tarjetas, primero
+    Poisson y luego binomial negativa.
+21. **Actualización semanal:** los modelos de conteo se reestiman cada lunes, así que un partido del sábado no
+    ve lo jugado el miércoles anterior. Elo sí lo ve. Lo manda el protocolo y va en contra de los conteos.
+
+## 23-dic-2026 (fase 5, escrito antes de correr la rejilla)
+
+22. **Gradient boosting: 8 configuraciones por mercado.** Hojas en {4, 8}; árboles en {60, 150}; y dos
+    puntos de partida: desde cero, o desde el pronóstico del peldaño anterior para aprender solo lo que
+    falta. Lo demás queda fijo en `futbol.gbm` (tasa 0,06; 100 partidos por hoja como mínimo; 50 % de los
+    insumos y 70 % de los partidos por árbol; L2 de 10).
+23. **Una sola variante, sin cuotas.** El protocolo preveía otra con cuotas previas a T, pero la fase 0 no
+    encontró cuotas con fecha válida. La altitud tampoco entra: no hay una fuente en el proyecto.
+24. **Insumos**, todos de días anteriores: la diferencia de Elo, las esperanzas y el pronóstico de los
+    ganadores de la fase 4, promedios de los últimos 5 y 20 partidos de cada equipo (goles, tiros, tiros al
+    arco, córners, tarjetas y puntos, a favor y en contra), descanso, partidos jugados, si es ascendido, el
+    mes, la liga y la frecuencia del evento en la liga durante el último año.
+25. **Entrena desde 2008-09**, la primera temporada con pronósticos de los peldaños anteriores, con las cinco
+    ligas juntas y cada lunes.
+26. **Calibración posterior:** pendiente y sesgo por clase, reestimados cada lunes con los pronósticos
+    anteriores del propio modelo. Empieza cuando hay 500; antes se publica sin calibrar.
+27. **Referencia descriptiva:** la frecuencia de la liga en los últimos 365 días. No es rival ni cambia
+    ningún veredicto; muestra cuánto de la mejora viene de usar datos recientes y no de conocer a los
+    equipos. Se agregó **después** de ver la fase 4.
+
+## 23-dic-2026 (fase 6, después de ver desarrollo y sin abrir la prueba)
+
+28. **Tarjetas mejoró de golpe en la fase 5** (log loss de 0,6805 a 0,6715) y se revisó como posible fuga. El
+    modelo pasa el detector con todos sus insumos. La mejora viene sobre todo de la diferencia de Elo y del
+    momento de la temporada: los partidos parejos traen más tarjetas (4,45 de promedio en el quinto más
+    parejo y 3,83 en el más desigual), y el modelo de conteo no lo tenía en cuenta.
+29. **El sello compara la versión menor de Python** (3.13) y la versión exacta de las bibliotecas.

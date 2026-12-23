@@ -1,0 +1,37 @@
+{
+ "1x2": {
+  "pares": 14,
+  "confirmados": 14,
+  "mejora_min": 4.930503122179464,
+  "mejora_mediana": 8.50669149653341,
+  "mejora_max": 9.973991080812738
+ },
+ "goles": {
+  "pares": 14,
+  "confirmados": 13,
+  "mejora_min": 0.8122651897801036,
+  "mejora_mediana": 1.8477877521187402,
+  "mejora_max": 2.8040718890558813
+ },
+ "ambos_marcan": {
+  "pares": 14,
+  "confirmados": 4,
+  "mejora_min": 0.0747334047675019,
+  "mejora_mediana": 0.40663923246051503,
+  "mejora_max": 0.7896038984879339
+ },
+ "corners": {
+  "pares": 14,
+  "confirmados": 10,
+  "mejora_min": 0.5696135988155215,
+  "mejora_mediana": 1.6476702182626146,
+  "mejora_max": 2.179055334815372
+ },
+ "tarjetas": {
+  "pares": 14,
+  "confirmados": 14,
+  "mejora_min": 1.7986595444670517,
+  "mejora_mediana": 2.6260093449036406,
+  "mejora_max": 3.7343777710531656
+ }
+}
