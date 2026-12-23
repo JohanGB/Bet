@@ -49,3 +49,24 @@ Cambios y precisiones posteriores al cierre del protocolo, con fecha y motivo.
     regresión. En 2007-08 no hay ascendidos previos y se usa la media de la liga.
 15. **Logística ordenada:** por liga, reestimada cada lunes con todo lo anterior salvo la primera
     temporada, en la que todos parten del mismo valor. La valoración sí se actualiza tras cada fecha.
+
+## 23-dic-2026 (fase 4, escrito antes de correr la rejilla)
+
+16. **Rejillas cerradas** (`futbol.escalera`). Sigma es la desviación del previo sobre ataque y defensa.
+    - 2a, Poisson: sin ponderar por tiempo; sigma en {0,15; 0,25; 0,40}. 3 configuraciones.
+    - 2b, Dixon-Coles: vida media en {180, 365, 730, 1460} días y las mismas sigmas. 12.
+    - 3, córners y tarjetas: vida media en {365, 730, 1460} días y sigma en {0,05; 0,10; 0,20}, con
+      Poisson y con binomial negativa. 18 por mercado.
+
+    En cada mercado gana la configuración de menor log loss, y se publican todas.
+17. **Dixon-Coles en dos pasos:** primero las esperanzas y luego la corrección de marcadores bajos, con las
+    esperanzas fijas. Es una aproximación a estimarlo todo junto.
+18. **La dispersión se estima sobre el total** de córners o tarjetas, no por equipo. Así recoge también que
+    los conteos de los dos equipos suben o bajan juntos. Si no hay sobredispersión, queda Poisson.
+19. **Ascendidos:** su previo se centra en el promedio de los ascendidos anteriores al cerrar su primer año.
+    Hasta que jueguen en la temporada, entran con ese promedio.
+20. **Comparaciones:** contra B0, Holm entre los peldaños del mercado. Cada peldaño se compara además con el
+    último que haya avanzado, con p < 0,05. El orden es el del protocolo; en córners y tarjetas, primero
+    Poisson y luego binomial negativa.
+21. **Actualización semanal:** los modelos de conteo se reestiman cada lunes, así que un partido del sábado no
+    ve lo jugado el miércoles anterior. Elo sí lo ve. Lo manda el protocolo y va en contra de los conteos.
