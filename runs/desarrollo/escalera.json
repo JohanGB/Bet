@@ -1,0 +1,605 @@
+{
+ "1x2": {
+  "partidos": 27213,
+  "b0": {
+   "log_loss": 1.067417800853862
+  },
+  "peldanos": {
+   "elo": {
+    "config": "K=10 local=65 goles=sí regresión=0.1",
+    "log_loss": 0.9867490287478254,
+    "p_b0": 1.8929726203736085e-57,
+    "pendientes": {
+     "L": 0.8967308823671335,
+     "E": 0.8349011549734122,
+     "V": 0.9387849151884394
+    },
+    "brier": 0.58811817646824,
+    "configuraciones": [
+     {
+      "config": "K=10 local=65 goles=no regresión=0.1",
+      "log_loss": 0.9882091928880136
+     },
+     {
+      "config": "K=10 local=65 goles=no regresión=0.3",
+      "log_loss": 0.9887785431963667
+     },
+     {
+      "config": "K=10 local=65 goles=sí regresión=0.1",
+      "log_loss": 0.9867490287478254
+     },
+     {
+      "config": "K=10 local=65 goles=sí regresión=0.3",
+      "log_loss": 0.9873071363048954
+     },
+     {
+      "config": "K=20 local=65 goles=no regresión=0.1",
+      "log_loss": 0.9882780912905785
+     },
+     {
+      "config": "K=20 local=65 goles=no regresión=0.3",
+      "log_loss": 0.9900316826784981
+     },
+     {
+      "config": "K=20 local=65 goles=sí regresión=0.1",
+      "log_loss": 0.9872508528941294
+     },
+     {
+      "config": "K=20 local=65 goles=sí regresión=0.3",
+      "log_loss": 0.9888043009852157
+     },
+     {
+      "config": "K=30 local=65 goles=no regresión=0.1",
+      "log_loss": 0.9904380253943885
+     },
+     {
+      "config": "K=30 local=65 goles=no regresión=0.3",
+      "log_loss": 0.9924154843357239
+     },
+     {
+      "config": "K=30 local=65 goles=sí regresión=0.1",
+      "log_loss": 0.9896847301099531
+     },
+     {
+      "config": "K=30 local=65 goles=sí regresión=0.3",
+      "log_loss": 0.9914169671240247
+     },
+     {
+      "config": "K=20 local=40 goles=no regresión=0.3",
+      "log_loss": 0.9901174317247208
+     },
+     {
+      "config": "K=20 local=40 goles=sí regresión=0.3",
+      "log_loss": 0.9888240986397453
+     },
+     {
+      "config": "K=20 local=90 goles=no regresión=0.3",
+      "log_loss": 0.9899220108465214
+     },
+     {
+      "config": "K=20 local=90 goles=sí regresión=0.3",
+      "log_loss": 0.9887629276128582
+     }
+    ],
+    "rps": 0.20062835958643266,
+    "p_b0_holm": 1.8929726203736085e-57,
+    "resultado": "avanza"
+   },
+   "poisson": {
+    "config": "sin ponderar, sigma 0.25",
+    "log_loss": 0.9968308009394163,
+    "p_b0": 1.3632842918253253e-65,
+    "pendientes": {
+     "L": 1.071335264108615,
+     "E": 1.0715873717172815,
+     "V": 1.1147256964293377
+    },
+    "brier": 0.5948484278401334,
+    "configuraciones": [
+     {
+      "config": "sin ponderar, sigma 0.15",
+      "log_loss": 0.9975253889867423
+     },
+     {
+      "config": "sin ponderar, sigma 0.25",
+      "log_loss": 0.9968308009394163
+     },
+     {
+      "config": "sin ponderar, sigma 0.4",
+      "log_loss": 0.9972603905318161
+     }
+    ],
+    "rps": 0.2037305772806357,
+    "p_b0_holm": 2.7265685836506506e-65,
+    "rival_anterior": "elo",
+    "p_anterior": 0.9999962629298424,
+    "resultado": "no avanza: no supera al anterior"
+   },
+   "dixon_coles": {
+    "config": "vida media 365 días, sigma 0.4",
+    "log_loss": 0.9855717409180905,
+    "p_b0": 1.4049662438172612e-79,
+    "pendientes": {
+     "L": 1.061888716103507,
+     "E": 1.0145439603007655,
+     "V": 1.0936531188367355
+    },
+    "brier": 0.5873954303077675,
+    "configuraciones": [
+     {
+      "config": "vida media 180 días, sigma 0.15",
+      "log_loss": 1.0052871376632062
+     },
+     {
+      "config": "vida media 180 días, sigma 0.25",
+      "log_loss": 0.9903116459431971
+     },
+     {
+      "config": "vida media 180 días, sigma 0.4",
+      "log_loss": 0.9870988524682657
+     },
+     {
+      "config": "vida media 365 días, sigma 0.15",
+      "log_loss": 0.9952334363686639
+     },
+     {
+      "config": "vida media 365 días, sigma 0.25",
+      "log_loss": 0.9868213316863745
+     },
+     {
+      "config": "vida media 365 días, sigma 0.4",
+      "log_loss": 0.9855717409180905
+     },
+     {
+      "config": "vida media 730 días, sigma 0.15",
+      "log_loss": 0.9920254955385092
+     },
+     {
+      "config": "vida media 730 días, sigma 0.25",
+      "log_loss": 0.9877916587972633
+     },
+     {
+      "config": "vida media 730 días, sigma 0.4",
+      "log_loss": 0.9874859544822767
+     },
+     {
+      "config": "vida media 1460 días, sigma 0.15",
+      "log_loss": 0.9927825921047055
+     },
+     {
+      "config": "vida media 1460 días, sigma 0.25",
+      "log_loss": 0.9905562280369287
+     },
+     {
+      "config": "vida media 1460 días, sigma 0.4",
+      "log_loss": 0.9906611745681642
+     }
+    ],
+    "rps": 0.20023751995456907,
+    "p_b0_holm": 4.2148987314517836e-79,
+    "rival_anterior": "elo",
+    "p_anterior": 0.01877180624191421,
+    "resultado": "avanza"
+   }
+  },
+  "campeon": "dixon_coles"
+ },
+ "goles": {
+  "partidos": 27213,
+  "b0": {
+   "log_loss": 0.6914350630854048
+  },
+  "peldanos": {
+   "poisson": {
+    "config": "sin ponderar, sigma 0.15",
+    "log_loss": 0.6848813662976819,
+    "p_b0": 4.660871572423711e-06,
+    "pendientes": {
+     "no": 0.839661843660645,
+     "si": 0.839661843660645
+    },
+    "brier": 0.4917828989306133,
+    "configuraciones": [
+     {
+      "config": "sin ponderar, sigma 0.15",
+      "log_loss": 0.6848813662976819
+     },
+     {
+      "config": "sin ponderar, sigma 0.25",
+      "log_loss": 0.6857653688188566
+     },
+     {
+      "config": "sin ponderar, sigma 0.4",
+      "log_loss": 0.6866779075455631
+     }
+    ],
+    "p_b0_holm": 4.660871572423711e-06,
+    "resultado": "avanza"
+   },
+   "dixon_coles": {
+    "config": "vida media 365 días, sigma 0.15",
+    "log_loss": 0.6800898020904363,
+    "p_b0": 3.442852553218411e-16,
+    "pendientes": {
+     "no": 1.0843725981087515,
+     "si": 1.0843725981087518
+    },
+    "brier": 0.48716173515266525,
+    "configuraciones": [
+     {
+      "config": "vida media 180 días, sigma 0.15",
+      "log_loss": 0.6811093350084232
+     },
+     {
+      "config": "vida media 180 días, sigma 0.25",
+      "log_loss": 0.681324571475599
+     },
+     {
+      "config": "vida media 180 días, sigma 0.4",
+      "log_loss": 0.6840344211177941
+     },
+     {
+      "config": "vida media 365 días, sigma 0.15",
+      "log_loss": 0.6800898020904363
+     },
+     {
+      "config": "vida media 365 días, sigma 0.25",
+      "log_loss": 0.6806620315162887
+     },
+     {
+      "config": "vida media 365 días, sigma 0.4",
+      "log_loss": 0.6822979895744246
+     },
+     {
+      "config": "vida media 730 días, sigma 0.15",
+      "log_loss": 0.6806669869659917
+     },
+     {
+      "config": "vida media 730 días, sigma 0.25",
+      "log_loss": 0.6813952867557178
+     },
+     {
+      "config": "vida media 730 días, sigma 0.4",
+      "log_loss": 0.6825430084344875
+     },
+     {
+      "config": "vida media 1460 días, sigma 0.15",
+      "log_loss": 0.6820003136403632
+     },
+     {
+      "config": "vida media 1460 días, sigma 0.25",
+      "log_loss": 0.682794853916249
+     },
+     {
+      "config": "vida media 1460 días, sigma 0.4",
+      "log_loss": 0.6837775256854812
+     }
+    ],
+    "p_b0_holm": 6.885705106436822e-16,
+    "rival_anterior": "poisson",
+    "p_anterior": 1.1884947228181364e-05,
+    "resultado": "avanza"
+   }
+  },
+  "campeon": "dixon_coles"
+ },
+ "ambos_marcan": {
+  "partidos": 27213,
+  "b0": {
+   "log_loss": 0.6913268930416809
+  },
+  "peldanos": {
+   "poisson": {
+    "config": "sin ponderar, sigma 0.15",
+    "log_loss": 0.6903442081677637,
+    "p_b0": 0.20395953020226842,
+    "pendientes": {
+     "no": 0.7121880954454883,
+     "si": 0.7121880954454883
+    },
+    "brier": 0.49721147700203133,
+    "configuraciones": [
+     {
+      "config": "sin ponderar, sigma 0.15",
+      "log_loss": 0.6903442081677637
+     },
+     {
+      "config": "sin ponderar, sigma 0.25",
+      "log_loss": 0.6911262821096449
+     },
+     {
+      "config": "sin ponderar, sigma 0.4",
+      "log_loss": 0.6918419558233495
+     }
+    ],
+    "p_b0_holm": 0.20395953020226842,
+    "resultado": "descartado: no supera a B0"
+   },
+   "dixon_coles": {
+    "config": "vida media 730 días, sigma 0.15",
+    "log_loss": 0.6880950395267129,
+    "p_b0": 0.0006739159735499794,
+    "pendientes": {
+     "no": 0.8614888742790966,
+     "si": 0.8614888742790965
+    },
+    "brier": 0.4949803822548816,
+    "configuraciones": [
+     {
+      "config": "vida media 180 días, sigma 0.15",
+      "log_loss": 0.689081812201152
+     },
+     {
+      "config": "vida media 180 días, sigma 0.25",
+      "log_loss": 0.6890376110743752
+     },
+     {
+      "config": "vida media 180 días, sigma 0.4",
+      "log_loss": 0.6907119623670646
+     },
+     {
+      "config": "vida media 365 días, sigma 0.15",
+      "log_loss": 0.6881974425433746
+     },
+     {
+      "config": "vida media 365 días, sigma 0.25",
+      "log_loss": 0.6883987804041999
+     },
+     {
+      "config": "vida media 365 días, sigma 0.4",
+      "log_loss": 0.6895293641262805
+     },
+     {
+      "config": "vida media 730 días, sigma 0.15",
+      "log_loss": 0.6880950395267129
+     },
+     {
+      "config": "vida media 730 días, sigma 0.25",
+      "log_loss": 0.688548403984584
+     },
+     {
+      "config": "vida media 730 días, sigma 0.4",
+      "log_loss": 0.6893880844429896
+     },
+     {
+      "config": "vida media 1460 días, sigma 0.15",
+      "log_loss": 0.6885490050259006
+     },
+     {
+      "config": "vida media 1460 días, sigma 0.25",
+      "log_loss": 0.6891278773630723
+     },
+     {
+      "config": "vida media 1460 días, sigma 0.4",
+      "log_loss": 0.6898497237875589
+     }
+    ],
+    "p_b0_holm": 0.0013478319470999589,
+    "resultado": "avanza"
+   }
+  },
+  "campeon": "dixon_coles"
+ },
+ "corners": {
+  "partidos": 27213,
+  "b0": {
+   "log_loss": 0.6922484301194357
+  },
+  "peldanos": {
+   "total_poisson": {
+    "config": "vida media 365 días, sigma 0.1",
+    "log_loss": 0.6815889730032262,
+    "p_b0": 9.8365310602021e-11,
+    "pendientes": {
+     "no": 0.8740459302495008,
+     "si": 0.8740459302495008
+    },
+    "brier": 0.48864289522847165,
+    "configuraciones": [
+     {
+      "config": "vida media 365 días, sigma 0.05",
+      "log_loss": 0.6825822125888935
+     },
+     {
+      "config": "vida media 365 días, sigma 0.1",
+      "log_loss": 0.6815889730032262
+     },
+     {
+      "config": "vida media 365 días, sigma 0.2",
+      "log_loss": 0.6838487923909676
+     },
+     {
+      "config": "vida media 730 días, sigma 0.05",
+      "log_loss": 0.6834939452118801
+     },
+     {
+      "config": "vida media 730 días, sigma 0.1",
+      "log_loss": 0.6832268433463046
+     },
+     {
+      "config": "vida media 730 días, sigma 0.2",
+      "log_loss": 0.6847895320177817
+     },
+     {
+      "config": "vida media 1460 días, sigma 0.05",
+      "log_loss": 0.685182432072725
+     },
+     {
+      "config": "vida media 1460 días, sigma 0.1",
+      "log_loss": 0.6853433219044095
+     },
+     {
+      "config": "vida media 1460 días, sigma 0.2",
+      "log_loss": 0.6866599754949733
+     }
+    ],
+    "p_b0_holm": 9.8365310602021e-11,
+    "resultado": "avanza"
+   },
+   "total_nb": {
+    "config": "vida media 365 días, sigma 0.1",
+    "log_loss": 0.6813165126763069,
+    "p_b0": 1.6315709370396263e-12,
+    "pendientes": {
+     "no": 0.9212069380567735,
+     "si": 0.9212069380567733
+    },
+    "brier": 0.48837084368159733,
+    "configuraciones": [
+     {
+      "config": "vida media 365 días, sigma 0.05",
+      "log_loss": 0.6825670799435574
+     },
+     {
+      "config": "vida media 365 días, sigma 0.1",
+      "log_loss": 0.6813165126763069
+     },
+     {
+      "config": "vida media 365 días, sigma 0.2",
+      "log_loss": 0.6831552784448467
+     },
+     {
+      "config": "vida media 730 días, sigma 0.05",
+      "log_loss": 0.6833540406179557
+     },
+     {
+      "config": "vida media 730 días, sigma 0.1",
+      "log_loss": 0.6828109624496097
+     },
+     {
+      "config": "vida media 730 días, sigma 0.2",
+      "log_loss": 0.6840336071106988
+     },
+     {
+      "config": "vida media 1460 días, sigma 0.05",
+      "log_loss": 0.6848231189595297
+     },
+     {
+      "config": "vida media 1460 días, sigma 0.1",
+      "log_loss": 0.684720400166978
+     },
+     {
+      "config": "vida media 1460 días, sigma 0.2",
+      "log_loss": 0.6857474593209704
+     }
+    ],
+    "p_b0_holm": 3.2631418740792527e-12,
+    "rival_anterior": "total_poisson",
+    "p_anterior": 0.0014745546168599699,
+    "resultado": "avanza"
+   }
+  },
+  "campeon": "total_nb"
+ },
+ "tarjetas": {
+  "partidos": 27212,
+  "b0": {
+   "log_loss": 0.6905952252340826
+  },
+  "peldanos": {
+   "total_poisson": {
+    "config": "vida media 365 días, sigma 0.2",
+    "log_loss": 0.6805467678059552,
+    "p_b0": 3.9850038575224784e-11,
+    "pendientes": {
+     "no": 0.8519310573470786,
+     "si": 0.8519310573470786
+    },
+    "brier": 0.48747673232633465,
+    "configuraciones": [
+     {
+      "config": "vida media 365 días, sigma 0.05",
+      "log_loss": 0.6845369049110144
+     },
+     {
+      "config": "vida media 365 días, sigma 0.1",
+      "log_loss": 0.6808018668213306
+     },
+     {
+      "config": "vida media 365 días, sigma 0.2",
+      "log_loss": 0.6805467678059552
+     },
+     {
+      "config": "vida media 730 días, sigma 0.05",
+      "log_loss": 0.6845101414676221
+     },
+     {
+      "config": "vida media 730 días, sigma 0.1",
+      "log_loss": 0.6818546279409198
+     },
+     {
+      "config": "vida media 730 días, sigma 0.2",
+      "log_loss": 0.6821171030379752
+     },
+     {
+      "config": "vida media 1460 días, sigma 0.05",
+      "log_loss": 0.6846775322132557
+     },
+     {
+      "config": "vida media 1460 días, sigma 0.1",
+      "log_loss": 0.6830274155293136
+     },
+     {
+      "config": "vida media 1460 días, sigma 0.2",
+      "log_loss": 0.683555053232895
+     }
+    ],
+    "p_b0_holm": 3.9850038575224784e-11,
+    "resultado": "avanza"
+   },
+   "total_nb": {
+    "config": "vida media 365 días, sigma 0.2",
+    "log_loss": 0.6804754409805555,
+    "p_b0": 8.124027916588364e-12,
+    "pendientes": {
+     "no": 0.8681043124587985,
+     "si": 0.8681043124587985
+    },
+    "brier": 0.4874186948660959,
+    "configuraciones": [
+     {
+      "config": "vida media 365 días, sigma 0.05",
+      "log_loss": 0.6847542936370447
+     },
+     {
+      "config": "vida media 365 días, sigma 0.1",
+      "log_loss": 0.6809403840334883
+     },
+     {
+      "config": "vida media 365 días, sigma 0.2",
+      "log_loss": 0.6804754409805555
+     },
+     {
+      "config": "vida media 730 días, sigma 0.05",
+      "log_loss": 0.6847399017193039
+     },
+     {
+      "config": "vida media 730 días, sigma 0.1",
+      "log_loss": 0.6819980505257615
+     },
+     {
+      "config": "vida media 730 días, sigma 0.2",
+      "log_loss": 0.6821134009767508
+     },
+     {
+      "config": "vida media 1460 días, sigma 0.05",
+      "log_loss": 0.6848942304286442
+     },
+     {
+      "config": "vida media 1460 días, sigma 0.1",
+      "log_loss": 0.6831658935382896
+     },
+     {
+      "config": "vida media 1460 días, sigma 0.2",
+      "log_loss": 0.6835917971203215
+     }
+    ],
+    "p_b0_holm": 1.624805583317673e-11,
+    "rival_anterior": "total_poisson",
+    "p_anterior": 0.1922590225260547,
+    "resultado": "no avanza: no supera al anterior"
+   }
+  },
+  "campeon": "total_poisson"
+ }
+}
