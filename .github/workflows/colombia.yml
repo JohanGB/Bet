@@ -1,0 +1,23 @@
+# Solo corre si alguien la lanza a mano (Actions > colombia > Run workflow).
+# Baja las páginas de RSSSF y las deja en la rama datos-rsssf, para revisarlas antes de fusionar.
+name: colombia
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  descargar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m fase0.descargar_colombia | tee -a "$GITHUB_STEP_SUMMARY"
+        shell: bash
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b datos-rsssf
+          git add data/raw
+          git commit -m "datos: resultados de Colombia (RSSSF)"
+          git push origin datos-rsssf
