@@ -1,0 +1,18 @@
+# Probabilidades en partidos de fútbol
+
+Modelos de probabilidad para 1X2, goles, ambos marcan, córners y tarjetas, evaluados con un
+protocolo escrito antes de ver resultados. **No es asesoría de apuestas.**
+
+- [Protocolo](docs/protocolo.md) (cerrado el 16-nov-2026) y [decisiones](docs/decisiones.md)
+- [Fase 0: fuentes, cobertura y rival](docs/fase0_datos.md)
+- [Estado](docs/estado.md)
+
+```
+pip install pytest
+python -m pytest -q
+python -m fase0.cobertura
+python -m fase0.contraste
+```
+
+Datos: [football-datasets](https://github.com/datasets/football-datasets) (PDDL 1.0, con origen en
+football-data.co.uk) y [openfootball](https://github.com/openfootball) (dominio público).
