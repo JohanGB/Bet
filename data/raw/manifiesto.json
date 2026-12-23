@@ -788,5 +788,55 @@
   "fuente": "https://github.com/openfootball/football.json/blob/d2e7f3a19cc33c927bc094a6206e6251475cfa20/2023-24/it.1.json",
   "version": "2026-12-22",
   "sha256": "47734fc8d2ec34c5529ca814c97d1c86ecddc4a2c8095506d9b12f29cb283308"
+ },
+ "data/raw/rsssf/col2017_20261223.html": {
+  "fuente": "https://rsssf.org/tablesc/col2017.html",
+  "version": "2026-12-23",
+  "sha256": "883ed647821dac25c9eae127cd06f59fdf9dfa4f82694da41199aa0bb974cb20"
+ },
+ "data/raw/rsssf/col2018_20261223.html": {
+  "fuente": "https://rsssf.org/tablesc/col2018.html",
+  "version": "2026-12-23",
+  "sha256": "a19978beac041aa9bc79969464f3d50035531c71e3c3403e43195dfd48f5f8c8"
+ },
+ "data/raw/rsssf/col2019_20261223.html": {
+  "fuente": "https://rsssf.org/tablesc/col2019.html",
+  "version": "2026-12-23",
+  "sha256": "42cb742f8421dfb3784647e04949e77c75b32d28a28a2db8e1220962aba05e14"
+ },
+ "data/raw/rsssf/col2020_20261223.html": {
+  "fuente": "https://rsssf.org/tablesc/col2020.html",
+  "version": "2026-12-23",
+  "sha256": "59a141b918bd954b7c5371ee53d443fc95b002401b424ac9eeed4cd7f4f101d1"
+ },
+ "data/raw/rsssf/col2021_20261223.html": {
+  "fuente": "https://rsssf.org/tablesc/col2021.html",
+  "version": "2026-12-23",
+  "sha256": "4e242cc4f0f7a0cf8074dcf63caeffa679bbd0ab21487c289e83a0adec738c3c"
+ },
+ "data/raw/rsssf/col2022_20261223.html": {
+  "fuente": "https://rsssf.org/tablesc/col2022.html",
+  "version": "2026-12-23",
+  "sha256": "2c1053146836481e0280128f865b93afc600589070de5244f6025c32486d743f"
+ },
+ "data/raw/rsssf/col2023_20261223.html": {
+  "fuente": "https://rsssf.org/tablesc/col2023.html",
+  "version": "2026-12-23",
+  "sha256": "446ea06cf4638e8933cca47ae7403f1fa076e651892ff6321b534a2b6193cad2"
+ },
+ "data/raw/rsssf/col2024_20261223.html": {
+  "fuente": "https://rsssf.org/tablesc/col2024.html",
+  "version": "2026-12-23",
+  "sha256": "8e75858a5222f78c23acf7c58ce39fc2dcd20c428dc530c5a9b26f49b1c71f08"
+ },
+ "data/raw/rsssf/col2025_20261223.html": {
+  "fuente": "https://rsssf.org/tablesc/col2025.html",
+  "version": "2026-12-23",
+  "sha256": "41c1a63488cdb192a0b07b4ddc3ec3cdcb6032b7027fc670ebe7a22be1b10d35"
+ },
+ "data/raw/rsssf/col2026_20261223.html": {
+  "fuente": "https://rsssf.org/tablesc/col2026.html",
+  "version": "2026-12-23",
+  "sha256": "56e924cb9213d43ae23ef790db8b6e596496ca19ebbea1772e6da86bb6ef53e2"
  }
 }
