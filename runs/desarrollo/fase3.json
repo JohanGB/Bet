@@ -1,0 +1,283 @@
+{
+ "partidos": 27213,
+ "fechas": 2692,
+ "temporadas": [
+  "0910",
+  "1011",
+  "1112",
+  "1213",
+  "1314",
+  "1415",
+  "1516",
+  "1617",
+  "1718",
+  "1819",
+  "1920",
+  "2021",
+  "2122",
+  "2223",
+  "2324"
+ ],
+ "1x2": {
+  "b0": {
+   "log_loss": 1.067417800853862,
+   "brier": 0.645062021506664,
+   "rps": 0.2279605126045947
+  },
+  "elo": {
+   "config": {
+    "k": 10,
+    "local": 65,
+    "por_goles": true,
+    "regresion": 0.1
+   },
+   "nombre": "K=10 local=65 goles=sí regresión=0.1",
+   "log_loss": 0.9867490287478254,
+   "brier": 0.58811817646824,
+   "rps": 0.20062835958643266
+  },
+  "dm": {
+   "diferencia": -0.08066877210603648,
+   "estadistico": -16.31701046319338,
+   "p": 1.8929726203736085e-57,
+   "fechas": 2692
+  },
+  "pendientes": {
+   "L": 0.8967308823671335,
+   "E": 0.8349011549734122,
+   "V": 0.9387849151884394
+  },
+  "casos": {
+   "L": 12288,
+   "E": 6891,
+   "V": 8034
+  },
+  "supera_a_b0": true,
+  "calibrado": true,
+  "avanza": true,
+  "por_liga": {
+   "b0": {
+    "bundesliga": 1.0673,
+    "la-liga": 1.05869,
+    "ligue-1": 1.07434,
+    "premier-league": 1.06364,
+    "serie-a": 1.07332
+   },
+   "elo": {
+    "bundesliga": 1.00101,
+    "la-liga": 0.96772,
+    "ligue-1": 1.01455,
+    "premier-league": 0.97242,
+    "serie-a": 0.98169
+   }
+  },
+  "por_temporada": {
+   "b0": {
+    "0910": 1.05402,
+    "1011": 1.05669,
+    "1112": 1.0613,
+    "1213": 1.06539,
+    "1314": 1.05867,
+    "1415": 1.07152,
+    "1516": 1.07185,
+    "1617": 1.04963,
+    "1718": 1.06727,
+    "1819": 1.07004,
+    "1920": 1.07155,
+    "2021": 1.09377,
+    "2122": 1.07897,
+    "2223": 1.06363,
+    "2324": 1.0776
+   },
+   "elo": {
+    "0910": 0.98541,
+    "1011": 1.0164,
+    "1112": 1.00203,
+    "1213": 0.98394,
+    "1314": 0.96585,
+    "1415": 0.99088,
+    "1516": 0.99859,
+    "1617": 0.94418,
+    "1718": 0.96593,
+    "1819": 0.9844,
+    "1920": 0.99442,
+    "2021": 1.00901,
+    "2122": 0.99245,
+    "2223": 0.99127,
+    "2324": 0.97645
+   }
+  },
+  "sin_publico": {
+   "b0": 1.08298,
+   "elo": 1.00192
+  }
+ },
+ "rejilla": [
+  {
+   "k": 10,
+   "local": 65,
+   "por_goles": false,
+   "regresion": 0.1,
+   "log_loss": 0.9882091928880136
+  },
+  {
+   "k": 10,
+   "local": 65,
+   "por_goles": false,
+   "regresion": 0.3,
+   "log_loss": 0.9887785431963667
+  },
+  {
+   "k": 10,
+   "local": 65,
+   "por_goles": true,
+   "regresion": 0.1,
+   "log_loss": 0.9867490287478254
+  },
+  {
+   "k": 10,
+   "local": 65,
+   "por_goles": true,
+   "regresion": 0.3,
+   "log_loss": 0.9873071363048954
+  },
+  {
+   "k": 20,
+   "local": 65,
+   "por_goles": false,
+   "regresion": 0.1,
+   "log_loss": 0.9882780912905785
+  },
+  {
+   "k": 20,
+   "local": 65,
+   "por_goles": false,
+   "regresion": 0.3,
+   "log_loss": 0.9900316826784981
+  },
+  {
+   "k": 20,
+   "local": 65,
+   "por_goles": true,
+   "regresion": 0.1,
+   "log_loss": 0.9872508528941294
+  },
+  {
+   "k": 20,
+   "local": 65,
+   "por_goles": true,
+   "regresion": 0.3,
+   "log_loss": 0.9888043009852157
+  },
+  {
+   "k": 30,
+   "local": 65,
+   "por_goles": false,
+   "regresion": 0.1,
+   "log_loss": 0.9904380253943885
+  },
+  {
+   "k": 30,
+   "local": 65,
+   "por_goles": false,
+   "regresion": 0.3,
+   "log_loss": 0.9924154843357239
+  },
+  {
+   "k": 30,
+   "local": 65,
+   "por_goles": true,
+   "regresion": 0.1,
+   "log_loss": 0.9896847301099531
+  },
+  {
+   "k": 30,
+   "local": 65,
+   "por_goles": true,
+   "regresion": 0.3,
+   "log_loss": 0.9914169671240247
+  },
+  {
+   "k": 20,
+   "local": 40,
+   "por_goles": false,
+   "regresion": 0.3,
+   "log_loss": 0.9901174317247208
+  },
+  {
+   "k": 20,
+   "local": 40,
+   "por_goles": true,
+   "regresion": 0.3,
+   "log_loss": 0.9888240986397453
+  },
+  {
+   "k": 20,
+   "local": 90,
+   "por_goles": false,
+   "regresion": 0.3,
+   "log_loss": 0.9899220108465214
+  },
+  {
+   "k": 20,
+   "local": 90,
+   "por_goles": true,
+   "regresion": 0.3,
+   "log_loss": 0.9887629276128582
+  }
+ ],
+ "b0": {
+  "goles": {
+   "partidos": 27213,
+   "frecuencia": 0.5176202550251718,
+   "log_loss": 0.6914350630854048,
+   "brier": 0.49829084993212447,
+   "por_liga": {
+    "bundesliga": 0.68189,
+    "la-liga": 0.69335,
+    "ligue-1": 0.69362,
+    "premier-league": 0.69251,
+    "serie-a": 0.69401
+   }
+  },
+  "ambos_marcan": {
+   "partidos": 27213,
+   "frecuencia": 0.5249696836070995,
+   "log_loss": 0.6913268930416809,
+   "brier": 0.49818428022149247,
+   "por_liga": {
+    "bundesliga": 0.68389,
+    "la-liga": 0.6933,
+    "ligue-1": 0.69374,
+    "premier-league": 0.69319,
+    "serie-a": 0.69114
+   }
+  },
+  "corners": {
+   "partidos": 27213,
+   "frecuencia": 0.4909050821298644,
+   "log_loss": 0.6922484301194357,
+   "brier": 0.49909601048485785,
+   "por_liga": {
+    "bundesliga": 0.69628,
+    "la-liga": 0.69007,
+    "ligue-1": 0.69381,
+    "premier-league": 0.69402,
+    "serie-a": 0.6879
+   }
+  },
+  "tarjetas": {
+   "partidos": 27212,
+   "frecuencia": 0.5019109216522123,
+   "log_loss": 0.6905952252340826,
+   "brier": 0.4974488008798752,
+   "por_liga": {
+    "bundesliga": 0.69078,
+    "la-liga": 0.68943,
+    "ligue-1": 0.69153,
+    "premier-league": 0.69003,
+    "serie-a": 0.69128
+   }
+  }
+ }
+}

@@ -98,6 +98,20 @@ def _miles(x: int) -> str:
     return f"{x:,}".replace(",", ".")
 
 
+def _lectura(r: dict) -> list[str]:
+    """Avisos que salen de los números, no de una opinión."""
+    c, avisos = r["1x2"]["elo"]["config"], []
+    bordes = [n for k, n in (("k", "K"), ("regresion", "la regresión"))
+              if c[k] in (min(x[k] for x in r["rejilla"]), max(x[k] for x in r["rejilla"]))]
+    if bordes:
+        avisos.append(f"- La ganadora quedó en el borde de la rejilla en {' y '.join(bordes)}: podría haber un valor "
+                      "mejor por fuera. La rejilla era cerrada y no se amplía después de ver el resultado.")
+    if min(r["1x2"]["pendientes"].values()) < 1:
+        avisos.append("- Una pendiente menor que 1 indica exceso de confianza: los favoritos ganan algo menos de lo "
+                      "que dice el modelo.")
+    return [*avisos, ""] if avisos else []
+
+
 def reporte(r: dict) -> str:
     x, ligas = r["1x2"], datos.particion()["ligas"]
     mejora = 100 * (1 - x["elo"]["log_loss"] / x["b0"]["log_loss"])
@@ -121,6 +135,7 @@ def reporte(r: dict) -> str:
         + "; ".join(f"{n} {_n(x['pendientes'][c], 2)}" for c, n in
                     (("L", "local"), ("E", "empate"), ("V", "visitante"))) + ".", "",
         "![Fiabilidad de Elo](figuras/fiabilidad_elo.png)", "",
+        *_lectura(r),
         "| liga | B0 | Elo |", "|---|---|---|",
         *[f"| {n} | {_n(x['por_liga']['b0'][k])} | {_n(x['por_liga']['elo'][k])} |" for k, n in ligas.items()],
         f"| Temporadas con partidos sin público (2019-20 y 2020-21) | {_n(x['sin_publico']['b0'])} | "
