@@ -84,3 +84,14 @@ def test_mismo_resultado_con_la_misma_semilla(tabla):
     q = a.notna().all(axis=1).to_numpy()
     assert set(tabla.temporada[q]) == {"0910", "1011"}
     assert np.allclose(a[q].sum(axis=1), 1)
+
+
+def test_el_modelo_real_de_tarjetas_no_tiene_fugas():
+    """Fue el que más mejoró: se revisa con todos sus insumos, no con los de juguete."""
+    from futbol import escalera
+    t = datos.cargar_desarrollo(("la-liga",))
+    t = t[t.temporada <= "1011"].reset_index(drop=True)
+    f = t[t.temporada == "1011"].fecha
+    n = fugas.revisar(lambda x: escalera.pronosticar_gbm(x, "tarjetas", 4, True, (150,))[150], t,
+                      [f.iloc[200]], semilla=9)
+    assert n > 0

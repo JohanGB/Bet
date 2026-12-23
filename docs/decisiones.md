@@ -90,3 +90,11 @@ Cambios y precisiones posteriores al cierre del protocolo, con fecha y motivo.
 27. **Referencia descriptiva:** la frecuencia de la liga en los últimos 365 días. No es rival ni cambia
     ningún veredicto; muestra cuánto de la mejora viene de usar datos recientes y no de conocer a los
     equipos. Se agregó **después** de ver la fase 4.
+
+## 23-dic-2026 (fase 6, después de ver desarrollo y sin abrir la prueba)
+
+28. **Tarjetas mejoró de golpe en la fase 5** (log loss de 0,6805 a 0,6715) y se revisó como posible fuga. El
+    modelo pasa el detector con todos sus insumos. La mejora viene sobre todo de la diferencia de Elo y del
+    momento de la temporada: los partidos parejos traen más tarjetas (4,45 de promedio en el quinto más
+    parejo y 3,83 en el más desigual), y el modelo de conteo no lo tenía en cuenta.
+29. **El sello compara la versión menor de Python** (3.13) y la versión exacta de las bibliotecas.

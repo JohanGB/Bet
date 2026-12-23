@@ -176,13 +176,64 @@
      }
     ],
     "rps": 0.20023751995456907,
-    "p_b0_holm": 4.2148987314517836e-79,
+    "p_b0_holm": 5.619864975269045e-79,
     "rival_anterior": "elo",
     "p_anterior": 0.01877180624191421,
     "resultado": "avanza"
+   },
+   "gbm": {
+    "config": "4 hojas, 60 árboles, sobre el peldaño anterior",
+    "log_loss": 0.9824492760927211,
+    "p_b0": 3.0093480136555095e-79,
+    "pendientes": {
+     "L": 1.0405322586331118,
+     "E": 0.9486725720460698,
+     "V": 1.0325864617680738
+    },
+    "brier": 0.585184299193561,
+    "configuraciones": [
+     {
+      "config": "4 hojas, 60 árboles, desde cero",
+      "log_loss": 0.9826041779535042
+     },
+     {
+      "config": "4 hojas, 150 árboles, desde cero",
+      "log_loss": 0.9835199103064518
+     },
+     {
+      "config": "4 hojas, 60 árboles, sobre el peldaño anterior",
+      "log_loss": 0.9824492760927211
+     },
+     {
+      "config": "4 hojas, 150 árboles, sobre el peldaño anterior",
+      "log_loss": 0.9840713407712867
+     },
+     {
+      "config": "8 hojas, 60 árboles, desde cero",
+      "log_loss": 0.9832782074904547
+     },
+     {
+      "config": "8 hojas, 150 árboles, desde cero",
+      "log_loss": 0.9866520177049743
+     },
+     {
+      "config": "8 hojas, 60 árboles, sobre el peldaño anterior",
+      "log_loss": 0.9831145353316857
+     },
+     {
+      "config": "8 hojas, 150 árboles, sobre el peldaño anterior",
+      "log_loss": 0.98720690661155
+     }
+    ],
+    "rps": 0.19920610316513945,
+    "p_b0_holm": 9.028044040966528e-79,
+    "rival_anterior": "dixon_coles",
+    "p_anterior": 0.0001964436100317642,
+    "resultado": "avanza"
    }
   },
-  "campeon": "dixon_coles"
+  "campeon": "gbm",
+  "reciente": 1.0679835739498058
  },
  "goles": {
   "partidos": 27213,
@@ -279,9 +330,58 @@
     "rival_anterior": "poisson",
     "p_anterior": 1.1884947228181364e-05,
     "resultado": "avanza"
+   },
+   "gbm": {
+    "config": "4 hojas, 60 árboles, sobre el peldaño anterior",
+    "log_loss": 0.6788653855503209,
+    "p_b0": 1.584610576748422e-16,
+    "pendientes": {
+     "no": 1.0722190426249079,
+     "si": 1.0722190426249079
+    },
+    "brier": 0.4859732494091998,
+    "configuraciones": [
+     {
+      "config": "4 hojas, 60 árboles, desde cero",
+      "log_loss": 0.6794020899254112
+     },
+     {
+      "config": "4 hojas, 150 árboles, desde cero",
+      "log_loss": 0.6799058448062699
+     },
+     {
+      "config": "4 hojas, 60 árboles, sobre el peldaño anterior",
+      "log_loss": 0.6788653855503209
+     },
+     {
+      "config": "4 hojas, 150 árboles, sobre el peldaño anterior",
+      "log_loss": 0.679683912411807
+     },
+     {
+      "config": "8 hojas, 60 árboles, desde cero",
+      "log_loss": 0.6797125285160902
+     },
+     {
+      "config": "8 hojas, 150 árboles, desde cero",
+      "log_loss": 0.6811831892140133
+     },
+     {
+      "config": "8 hojas, 60 árboles, sobre el peldaño anterior",
+      "log_loss": 0.6789272994047907
+     },
+     {
+      "config": "8 hojas, 150 árboles, sobre el peldaño anterior",
+      "log_loss": 0.6807475384862858
+     }
+    ],
+    "p_b0_holm": 4.753831730245266e-16,
+    "rival_anterior": "dixon_coles",
+    "p_anterior": 0.0002629231667601443,
+    "resultado": "avanza"
    }
   },
-  "campeon": "dixon_coles"
+  "campeon": "gbm",
+  "reciente": 0.6896770672287984
  },
  "ambos_marcan": {
   "partidos": 27213,
@@ -376,9 +476,58 @@
     ],
     "p_b0_holm": 0.0013478319470999589,
     "resultado": "avanza"
+   },
+   "gbm": {
+    "config": "4 hojas, 60 árboles, sobre el peldaño anterior",
+    "log_loss": 0.6879705675511304,
+    "p_b0": 2.4104372268400956e-05,
+    "pendientes": {
+     "no": 1.1071638559965071,
+     "si": 1.107163855996507
+    },
+    "brier": 0.4948537132544264,
+    "configuraciones": [
+     {
+      "config": "4 hojas, 60 árboles, desde cero",
+      "log_loss": 0.688267457906933
+     },
+     {
+      "config": "4 hojas, 150 árboles, desde cero",
+      "log_loss": 0.6886325159275825
+     },
+     {
+      "config": "4 hojas, 60 árboles, sobre el peldaño anterior",
+      "log_loss": 0.6879705675511304
+     },
+     {
+      "config": "4 hojas, 150 árboles, sobre el peldaño anterior",
+      "log_loss": 0.6882869898614418
+     },
+     {
+      "config": "8 hojas, 60 árboles, desde cero",
+      "log_loss": 0.6885994964201084
+     },
+     {
+      "config": "8 hojas, 150 árboles, desde cero",
+      "log_loss": 0.6891938818576567
+     },
+     {
+      "config": "8 hojas, 60 árboles, sobre el peldaño anterior",
+      "log_loss": 0.6882987579186265
+     },
+     {
+      "config": "8 hojas, 150 árboles, sobre el peldaño anterior",
+      "log_loss": 0.6891219412483461
+     }
+    ],
+    "p_b0_holm": 7.231311680520286e-05,
+    "rival_anterior": "dixon_coles",
+    "p_anterior": 0.3128768903196542,
+    "resultado": "no avanza: no supera al anterior"
    }
   },
-  "campeon": "dixon_coles"
+  "campeon": "dixon_coles",
+  "reciente": 0.691422561036551
  },
  "corners": {
   "partidos": 27213,
@@ -487,9 +636,58 @@
     "rival_anterior": "total_poisson",
     "p_anterior": 0.0014745546168599699,
     "resultado": "avanza"
+   },
+   "gbm": {
+    "config": "4 hojas, 60 árboles, sobre el peldaño anterior",
+    "log_loss": 0.6811266249815023,
+    "p_b0": 9.987795695038717e-14,
+    "pendientes": {
+     "no": 0.9626945171045305,
+     "si": 0.9626945171045306
+    },
+    "brier": 0.4881642337649781,
+    "configuraciones": [
+     {
+      "config": "4 hojas, 60 árboles, desde cero",
+      "log_loss": 0.6822469249350057
+     },
+     {
+      "config": "4 hojas, 150 árboles, desde cero",
+      "log_loss": 0.6826985543573345
+     },
+     {
+      "config": "4 hojas, 60 árboles, sobre el peldaño anterior",
+      "log_loss": 0.6811266249815023
+     },
+     {
+      "config": "4 hojas, 150 árboles, sobre el peldaño anterior",
+      "log_loss": 0.6820868502459735
+     },
+     {
+      "config": "8 hojas, 60 árboles, desde cero",
+      "log_loss": 0.6828187315437968
+     },
+     {
+      "config": "8 hojas, 150 árboles, desde cero",
+      "log_loss": 0.6841398740377918
+     },
+     {
+      "config": "8 hojas, 60 árboles, sobre el peldaño anterior",
+      "log_loss": 0.6817686257202817
+     },
+     {
+      "config": "8 hojas, 150 árboles, sobre el peldaño anterior",
+      "log_loss": 0.6834804246247967
+     }
+    ],
+    "p_b0_holm": 2.996338708511615e-13,
+    "rival_anterior": "total_nb",
+    "p_anterior": 0.1394666200623908,
+    "resultado": "no avanza: no supera al anterior"
    }
   },
-  "campeon": "total_nb"
+  "campeon": "total_nb",
+  "reciente": 0.6882169175901109
  },
  "tarjetas": {
   "partidos": 27212,
@@ -598,8 +796,57 @@
     "rival_anterior": "total_poisson",
     "p_anterior": 0.1922590225260547,
     "resultado": "no avanza: no supera al anterior"
+   },
+   "gbm": {
+    "config": "4 hojas, 150 árboles, sobre el peldaño anterior",
+    "log_loss": 0.6714728950541352,
+    "p_b0": 2.017680116403422e-21,
+    "pendientes": {
+     "no": 1.055430786068644,
+     "si": 1.055430786068644
+    },
+    "brier": 0.47874705186091354,
+    "configuraciones": [
+     {
+      "config": "4 hojas, 60 árboles, desde cero",
+      "log_loss": 0.673308163465492
+     },
+     {
+      "config": "4 hojas, 150 árboles, desde cero",
+      "log_loss": 0.6720707717785301
+     },
+     {
+      "config": "4 hojas, 60 árboles, sobre el peldaño anterior",
+      "log_loss": 0.6725169194732201
+     },
+     {
+      "config": "4 hojas, 150 árboles, sobre el peldaño anterior",
+      "log_loss": 0.6714728950541352
+     },
+     {
+      "config": "8 hojas, 60 árboles, desde cero",
+      "log_loss": 0.672173531193375
+     },
+     {
+      "config": "8 hojas, 150 árboles, desde cero",
+      "log_loss": 0.6721128590146761
+     },
+     {
+      "config": "8 hojas, 60 árboles, sobre el peldaño anterior",
+      "log_loss": 0.6716973910466597
+     },
+     {
+      "config": "8 hojas, 150 árboles, sobre el peldaño anterior",
+      "log_loss": 0.6718713393305883
+     }
+    ],
+    "p_b0_holm": 6.053040349210267e-21,
+    "rival_anterior": "total_poisson",
+    "p_anterior": 4.831481829490196e-07,
+    "resultado": "avanza"
    }
   },
-  "campeon": "total_poisson"
+  "campeon": "gbm",
+  "reciente": 0.6892424465244058
  }
 }

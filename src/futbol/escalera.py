@@ -199,17 +199,37 @@ def observado(t: pd.DataFrame, mercado: str) -> pd.Series:
     return modelos.ocurrio(t, mercado)
 
 
-def correr(cand: dict | None = None) -> dict:
+def correr(cand: dict | None = None) -> tuple[dict, pd.DataFrame]:
     t = datos.cargar_desarrollo()
     usar = t[desarrollo.evaluables(t)]
     cand = cand or candidatos()
-    r = {}
+    r, tramos = {}, []
     for m in MERCADOS:
         base = modelos.b0_1x2(t) if m == "1x2" else modelos.b0_binario(t, m)
         y = observado(usar, m)
         q = y.notna().to_numpy()
-        r[m] = comparar(base, cand[m], y[q].to_numpy(int), usar[q].set_index("partido").fecha)
-    return r
+        yy, fecha = y[q].to_numpy(int), usar[q].set_index("partido").fecha
+        r[m] = comparar(base, cand[m], yy, fecha)
+        r[m]["reciente"] = float(metricas.log_loss(reciente(t, m).loc[fecha.index], yy).mean())
+        if r[m]["campeon"] != "b0":
+            nombre = r[m]["peldanos"][r[m]["campeon"]]["config"]
+            p = dict(cand[m][r[m]["campeon"]])[nombre].loc[fecha.index]
+            for i, c in enumerate(p.columns):
+                if p.shape[1] == 3 or c == "si":
+                    f = metricas.fiabilidad(p[c], yy == i, fecha.to_numpy(), datos.particion()["semilla"])
+                    tramos.append(f.assign(mercado=m, clase=c))
+    return r, pd.concat(tramos, ignore_index=True)
+
+
+def reciente(t: pd.DataFrame, mercado: str) -> pd.DataFrame:
+    """Frecuencia de la liga en los últimos 365 días. Descriptiva: no es rival (punto 27)."""
+    y = observado(t, mercado)
+    if mercado == "1x2":
+        p = np.column_stack([gbm.frecuencia_reciente(t, (y == i).astype(float).to_numpy()) for i in range(3)])
+    else:
+        si = gbm.frecuencia_reciente(t, y.to_numpy())
+        p = np.column_stack([1 - si, si])
+    return _tabla(p, np.ones(len(t), bool), pd.Index(t.partido, name="partido"))
 
 
 # ----------------------------------------------------------------------- reporte
@@ -225,12 +245,15 @@ def reporte(r: dict) -> str:
          "cada ganador es optimista, porque se escogió sobre estos mismos partidos. Las temporadas 2024-25 y "
          "2025-26 siguen cerradas.", "",
          "2009-10 a 2023-24, cinco ligas. Generado por `python -m futbol.escalera`. Menor log loss es mejor.", "",
-         "| mercado | campeón | B0 | campeón | mejora |", "|---|---|---|---|---|"]
+         "| mercado | campeón | B0 | solo datos recientes | campeón | mejora |", "|---|---|---|---|---|---|"]
     for m, x in r.items():
         c = x["b0"] if x["campeon"] == "b0" else x["peldanos"][x["campeon"]]
         mejora = 100 * (1 - c["log_loss"] / x["b0"]["log_loss"])
-        s.append(f"| {MERCADOS[m]} | {nombre(x['campeon'])} | {n(x['b0']['log_loss'])} | {n(c['log_loss'])} | "
-                 f"{n(mejora, 2)} % |")
+        s.append(f"| {MERCADOS[m]} | {nombre(x['campeon'])} | {n(x['b0']['log_loss'])} | {n(x['reciente'])} | "
+                 f"{n(c['log_loss'])} | {n(mejora, 2)} % |")
+    s += ["", "«Solo datos recientes» es la frecuencia de la liga en el último año, sin mirar los equipos. No es rival: "
+          "muestra cuánto de la mejora no viene de conocerlos.", "",
+          "![Calibración de los campeones](figuras/fiabilidad_campeones.png)"]
     for m, x in r.items():
         s += ["", f"## {MERCADOS[m]}", "", f"{miles(x['partidos'])} partidos. B0: {n(x['b0']['log_loss'])}.", "",
               "| peldaño | mejor configuración | log loss | p frente a B0 (Holm) | p frente al anterior | "
@@ -251,12 +274,46 @@ def reporte(r: dict) -> str:
     return "\n".join(s)
 
 
-def guardar(r: dict) -> None:
+def figura(tramos: pd.DataFrame, destino: Path) -> None:
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+
+    titulos = {("1x2", "L"): "Gana el local", ("1x2", "E"): "Empate", ("1x2", "V"): "Gana el visitante",
+               ("goles", "si"): "Más de 2,5 goles", ("ambos_marcan", "si"): "Ambos marcan",
+               ("corners", "si"): "Más córners que la línea", ("tarjetas", "si"): "Más tarjetas que la línea"}
+    claves = [k for k in titulos if ((tramos.mercado == k[0]) & (tramos.clase == k[1])).any()]
+    fig, ejes = plt.subplots(2, 4, figsize=(12, 6.4), sharex=True, sharey=True)
+    for eje in ejes.flat[len(claves):]:
+        eje.set_visible(False)
+    for eje, k in zip(ejes.flat, claves):
+        g = tramos[(tramos.mercado == k[0]) & (tramos.clase == k[1])]
+        eje.plot([0, 100], [0, 100], color="#8a8f98", lw=1, ls=(0, (4, 3)))
+        for ok, color in ((True, "#1f6f8b"), (False, "#b9bec6")):
+            q = g[g.con_veredicto == ok]
+            eje.errorbar(100 * q.pronosticado, 100 * q.observado,
+                         yerr=100 * np.vstack([q.observado - q.bajo, q.alto - q.observado]).clip(0),
+                         fmt="o", ms=4.5, lw=1.3, color=color)
+        eje.set_title(titulos[k], fontsize=10.5)
+        eje.set(xlim=(0, 100), ylim=(0, 100), aspect="equal")
+        eje.grid(color="#e6e8eb", lw=0.6)
+        eje.spines[["top", "right"]].set_visible(False)
+        eje.tick_params(labelbottom=True)
+    fig.supxlabel("Pronosticado (%)", fontsize=10)
+    fig.supylabel("Ocurrió (%)", fontsize=10)
+    fig.tight_layout(h_pad=2.2)
+    fig.savefig(destino, dpi=140, metadata={"Software": None})
+
+
+def guardar(r: dict, tramos: pd.DataFrame) -> None:
+    figura(tramos, datos.RAIZ / "reports/figuras/fiabilidad_campeones.png")
+    tramos.to_csv(datos.RAIZ / "runs/desarrollo/escalera_fiabilidad.csv", index=False, lineterminator="\n",
+                  float_format="%.6f")
     (datos.RAIZ / "runs/desarrollo/escalera.json").write_text(
         json.dumps(r, ensure_ascii=False, indent=1, default=float) + "\n", encoding="utf-8", newline="\n")
     (datos.RAIZ / "reports/desarrollo_escalera.md").write_text(reporte(r), encoding="utf-8", newline="\n")
 
 
 if __name__ == "__main__":
-    guardar(correr())
+    guardar(*correr())
     sys.exit(0)
