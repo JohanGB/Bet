@@ -9,14 +9,14 @@ sobre las copias de `data/raw/`, cada una con su SHA-256 y su enlace de origen e
 | | 1X2 | más/menos goles | ambos marcan | córners | tarjetas |
 |---|---|---|---|---|---|
 | Inglaterra, España, Italia, Alemania, Francia | entra, rival B0 | entra, rival B0 | entra, rival B0 | entra, rival B0 | entra, rival B0 |
-| Colombia | pendiente, rival B0 | pendiente, rival B0 | pendiente, rival B0 | no entra | no entra |
+| Colombia | no entra | no entra | no entra | no entra | no entra |
 
 - **El rival es B0 (las frecuencias de la liga) en todo.** Ninguna liga llega al 95 % de cuotas
   válidas (ver abajo). El titular del proyecto dirá «supera las frecuencias; no se comparó con el
   mercado», o que no las supera.
-- **Colombia** tiene fuente con permiso de copia, pero falta bajarla y contar. La regla queda fijada
-  antes de verla: entra si hay 6 temporadas de desarrollo y las 2 de prueba con el 95 % de los
-  marcadores; con 5 de desarrollo queda descriptiva; si falta una de prueba, no entra.
+- **Colombia no entra.** La regla, escrita antes de descargar, pedía 6 temporadas de desarrollo y las
+  2 de prueba (2025 y 2026) con el 95 % de los marcadores. Sobran las de desarrollo, pero faltan las
+  dos de prueba: RSSSF solo trae de ellas las tablas y unos pocos partidos de la fase final (abajo).
 - **El árbitro no entra** en ningún modelo: solo Inglaterra lo trae completo y no se comprobó que la
   designación se publique antes de T.
 
@@ -37,6 +37,24 @@ prueba (2024-25 y 2025-26, 2). El mínimo era 5 + 2.
   2005-06 Francia no trae córners.
 - Francia 2019-20 tiene 279 partidos: la liga se terminó antes de tiempo por la pandemia. Se queda,
   marcada como episodio, según el protocolo.
+
+## Cobertura en Colombia
+
+Partidos con marcador en las páginas de RSSSF descargadas el 23-dic-2026
+(`fase0.descargar_colombia`), sin la Copa Colombia.
+
+| 2017 | 2018 | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
+|---|---|---|---|---|---|---|---|---|---|
+| 458 | 480 | 481 | 265 | 411 | 449 | 451 | 431 | **4** | **14** |
+
+- La página de 2025 se actualizó en junio de 2026 y aún no trae los partidos fecha por fecha. La de
+  2026 llega hasta el Apertura.
+- openfootball solo tiene 167 partidos de 2025 y nada de 2026: tampoco completa la prueba.
+- No se mueve la prueba a 2023 y 2024 para que Colombia quepa: el protocolo reserva las dos últimas
+  temporadas completas, y elegirlas según los datos disponibles sería cambiar la regla después.
+- Las páginas quedan guardadas. Si RSSSF completa 2025 y 2026, se puede reabrir con fecha y motivo en
+  `docs/decisiones.md`. En ese caso hay que declarar que en la revisión se vieron las tablas finales
+  de 2025.
 
 ## Por qué las cuotas no sirven como rival
 
@@ -84,7 +102,7 @@ Los córners y las tarjetas no se pudieron contrastar, porque openfootball no lo
 | [datasets/football-datasets](https://github.com/datasets/football-datasets) (copia de football-data.co.uk) | sí | cinco ligas desde 1993-94; goles, tiros, córners, tarjetas; sin cuotas | el repositorio declara dominio público (PDDL 1.0) | **entra**: fuente principal |
 | [football-data.co.uk](https://www.football-data.co.uk/) directa | sí | es el origen de la anterior; añade cuotas previas y de cierre | su [aviso legal](https://www.football-data.co.uk/disclaimer.php) no habla de copia ni de descarga automática | no hace falta: las cuotas no son rival |
 | [openfootball](https://github.com/openfootball) | sí | cinco ligas; Colombia 2023, 2024 y 167 partidos de 2025 | dominio público | **entra** solo para contrastar |
-| [RSSSF](https://rsssf.org/tablesc/col2022.html) | sí | Colombia fecha por fecha con marcador; se vieron páginas de 2018, 2019 y 2021 a 2026 | permite copiar citando a los autores | **candidata** para Colombia; falta descargarla |
+| [RSSSF](https://rsssf.org/tablesc/col2022.html) | sí | Colombia fecha por fecha con marcador; 2017 a 2024 completas o casi | permite copiar citando a los autores | descargada; no alcanza: faltan los partidos de 2025 y 2026 |
 | football-data.org (gratis) | sí | 12 competiciones; no agrega nada a lo que ya hay | requiere cuenta | no entra |
 | API-Football (gratis) | sí | 100 consultas al día; según terceros, solo temporadas 2022 a 2024 | prohíbe revender los datos | no entra: 3 temporadas no alcanzan |
 | FBref | sí | perdió las estadísticas avanzadas | [prohíbe](https://www.sports-reference.com/data_use.html) usar sus datos para entrenar modelos de predicción | no entra |
@@ -101,7 +119,5 @@ Los córners y las tarjetas no se pudieron contrastar, porque openfootball no lo
   una [copia de terceros](https://alexandrugris.github.io/assets/data_explanation.txt), no en el
   sitio original.
 - No se comprobó partido por partido que football-datasets sea fiel a football-data.co.uk.
-- La página de Colombia 2025 que se vio estaba actualizada a julio de 2025, sin el Finalización. Si
-  sigue así, 2025 no está completa y Colombia no puede entrar con esa temporada de prueba.
 - Resultados asignados en escritorio distintos de los anotados en `docs/decisiones.md` pueden haber
   pasado inadvertidos si las dos fuentes traen el mismo marcador.

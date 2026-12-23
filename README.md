@@ -16,3 +16,5 @@ python -m fase0.contraste
 
 Datos: [football-datasets](https://github.com/datasets/football-datasets) (PDDL 1.0, con origen en
 football-data.co.uk) y [openfootball](https://github.com/openfootball) (dominio público).
+Las páginas de Colombia en `data/raw/rsssf/` son de sus autores y de [RSSSF](https://rsssf.org/),
+que permite copiarlas citándolos; cada archivo conserva sus créditos.
