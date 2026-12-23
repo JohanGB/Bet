@@ -5,10 +5,11 @@ protocolo escrito antes de ver resultados. **No es asesoría de apuestas.**
 
 - [Protocolo](docs/protocolo.md) (cerrado el 16-nov-2026) y [decisiones](docs/decisiones.md)
 - [Fase 0: fuentes, cobertura y rival](docs/fase0_datos.md)
+- [Fase 1: tabla de partidos y candado](docs/fase1_datos.md)
 - [Estado](docs/estado.md)
 
 ```
-pip install pytest
+pip install -r requirements.txt
 python -m pytest -q
 python -m fase0.cobertura
 python -m fase0.contraste

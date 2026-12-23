@@ -21,3 +21,14 @@ Cambios y precisiones posteriores al cierre del protocolo, con fecha y motivo.
 7. **Colombia no entra.** Se descargó RSSSF (2017 a 2026) y se aplicó la regla escrita antes: faltan
    los partidos de las dos temporadas de prueba (4 de 2025 y 14 de 2026). Córners y tarjetas ya
    estaban fuera: no hay fuente gratuita y permitida. El proyecto sigue con las cinco ligas europeas.
+
+## 23-dic-2026 (fase 1, antes de correr ningún modelo)
+
+8. **Línea central con mediana entera.** El protocolo pide la terminada en ,5 más cercana a la mediana,
+   y con una mediana entera hay dos a la misma distancia. Se toma la que parte los partidos más cerca
+   de la mitad. Las líneas quedaron fijas en `config/lineas.json`.
+9. **Corte T sin hora de inicio.** La fuente no trae la hora. Se usa todo lo jugado hasta el día
+   anterior. Un partido que empezó muy tarde ese día pudo terminar después de las 23:59; el efecto es
+   mínimo y no involucra a los equipos del partido pronosticado, que no juegan dos días seguidos.
+10. **Los nombres de equipos** se leyeron también de las temporadas de prueba, para tener la identidad
+    completa. Un calendario no es un resultado.

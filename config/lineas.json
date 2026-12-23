@@ -1,0 +1,83 @@
+{
+ "goles": {
+  "central": 2.5,
+  "secundarias": [
+   1.5,
+   3.5
+  ]
+ },
+ "corners": {
+  "premier-league": {
+   "central": 10.5,
+   "secundarias": [
+    9.5,
+    11.5
+   ]
+  },
+  "la-liga": {
+   "central": 9.5,
+   "secundarias": [
+    8.5,
+    10.5
+   ]
+  },
+  "serie-a": {
+   "central": 10.5,
+   "secundarias": [
+    9.5,
+    11.5
+   ]
+  },
+  "bundesliga": {
+   "central": 9.5,
+   "secundarias": [
+    8.5,
+    10.5
+   ]
+  },
+  "ligue-1": {
+   "central": 9.5,
+   "secundarias": [
+    8.5,
+    10.5
+   ]
+  }
+ },
+ "tarjetas": {
+  "premier-league": {
+   "central": 3.5,
+   "secundarias": [
+    2.5,
+    4.5
+   ]
+  },
+  "la-liga": {
+   "central": 5.5,
+   "secundarias": [
+    4.5,
+    6.5
+   ]
+  },
+  "serie-a": {
+   "central": 4.5,
+   "secundarias": [
+    3.5,
+    5.5
+   ]
+  },
+  "bundesliga": {
+   "central": 3.5,
+   "secundarias": [
+    2.5,
+    4.5
+   ]
+  },
+  "ligue-1": {
+   "central": 3.5,
+   "secundarias": [
+    2.5,
+    4.5
+   ]
+  }
+ }
+}

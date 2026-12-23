@@ -1,0 +1,208 @@
+liga,id,nombre_fuente,primera,ultima,temporadas
+bundesliga,aachen,Aachen,0607,0607,1
+bundesliga,augsburg,Augsburg,1112,2526,15
+bundesliga,bayern-munich,Bayern Munich,0607,2526,20
+bundesliga,bielefeld,Bielefeld,0607,2122,5
+bundesliga,bochum,Bochum,0607,2425,8
+bundesliga,braunschweig,Braunschweig,1314,1314,1
+bundesliga,cottbus,Cottbus,0607,0809,3
+bundesliga,darmstadt,Darmstadt,1516,2324,3
+bundesliga,dortmund,Dortmund,0607,2526,20
+bundesliga,duisburg,Duisburg,0708,0708,1
+bundesliga,ein-frankfurt,Ein Frankfurt,0607,2526,19
+bundesliga,fc-koln,FC Koln,0809,2526,14
+bundesliga,fortuna-dusseldorf,Fortuna Dusseldorf,1213,1920,3
+bundesliga,freiburg,Freiburg,0910,2526,16
+bundesliga,greuther-furth,Greuther Furth,1213,2122,2
+bundesliga,hamburg,Hamburg,0607,2526,13
+bundesliga,hannover,Hannover,0607,1819,12
+bundesliga,hansa-rostock,Hansa Rostock,0708,0708,1
+bundesliga,heidenheim,Heidenheim,2324,2526,3
+bundesliga,hertha,Hertha,0607,2223,15
+bundesliga,hoffenheim,Hoffenheim,0809,2526,18
+bundesliga,holstein-kiel,Holstein Kiel,2425,2425,1
+bundesliga,ingolstadt,Ingolstadt,1516,1617,2
+bundesliga,kaiserslautern,Kaiserslautern,1011,1112,2
+bundesliga,karlsruhe,Karlsruhe,0708,0809,2
+bundesliga,leverkusen,Leverkusen,0607,2526,20
+bundesliga,mgladbach,M'gladbach,0607,2526,19
+bundesliga,mainz,Mainz,0607,2526,18
+bundesliga,nurnberg,Nurnberg,0607,1819,8
+bundesliga,paderborn,Paderborn,1415,1920,2
+bundesliga,rb-leipzig,RB Leipzig,1617,2526,10
+bundesliga,schalke-04,Schalke 04,0607,2223,16
+bundesliga,st-pauli,St Pauli,1011,2526,3
+bundesliga,stuttgart,Stuttgart,0607,2526,18
+bundesliga,union-berlin,Union Berlin,1920,2526,7
+bundesliga,werder-bremen,Werder Bremen,0607,2526,19
+bundesliga,wolfsburg,Wolfsburg,0607,2526,20
+la-liga,alaves,Alaves,1617,2526,9
+la-liga,almeria,Almeria,0708,2324,8
+la-liga,ath-bilbao,Ath Bilbao,0607,2526,20
+la-liga,ath-madrid,Ath Madrid,0607,2526,20
+la-liga,barcelona,Barcelona,0607,2526,20
+la-liga,betis,Betis,0607,2526,17
+la-liga,cadiz,Cadiz,2021,2324,4
+la-liga,celta,Celta,0607,2526,15
+la-liga,cordoba,Cordoba,1415,1415,1
+la-liga,eibar,Eibar,1415,2021,7
+la-liga,elche,Elche,1314,2526,6
+la-liga,espanol,Espanol,0607,2526,18
+la-liga,getafe,Getafe,0607,2526,19
+la-liga,gimnastic,Gimnastic,0607,0607,1
+la-liga,girona,Girona,1718,2526,6
+la-liga,granada,Granada,1112,2324,10
+la-liga,hercules,Hercules,1011,1011,1
+la-liga,huesca,Huesca,1819,2021,2
+la-liga,la-coruna,La Coruna,0607,1718,10
+la-liga,las-palmas,Las Palmas,1516,2425,5
+la-liga,leganes,Leganes,1617,2425,5
+la-liga,levante,Levante,0607,2526,14
+la-liga,malaga,Malaga,0809,1718,10
+la-liga,mallorca,Mallorca,0607,2526,13
+la-liga,murcia,Murcia,0708,0708,1
+la-liga,numancia,Numancia,0809,0809,1
+la-liga,osasuna,Osasuna,0607,2526,16
+la-liga,oviedo,Oviedo,2526,2526,1
+la-liga,real-madrid,Real Madrid,0607,2526,20
+la-liga,recreativo,Recreativo,0607,0809,3
+la-liga,santander,Santander,0607,1112,6
+la-liga,sevilla,Sevilla,0607,2526,20
+la-liga,sociedad,Sociedad,0607,2526,17
+la-liga,sp-gijon,Sp Gijon,0809,1617,6
+la-liga,tenerife,Tenerife,0910,0910,1
+la-liga,valencia,Valencia,0607,2526,20
+la-liga,valladolid,Valladolid,0708,2425,10
+la-liga,vallecano,Vallecano,1112,2526,11
+la-liga,villarreal,Villarreal,0607,2526,19
+la-liga,xerez,Xerez,0910,0910,1
+la-liga,zaragoza,Zaragoza,0607,1213,6
+ligue-1,ajaccio,Ajaccio,1112,2223,4
+ligue-1,ajaccio-gfco,Ajaccio GFCO,1516,1516,1
+ligue-1,amiens,Amiens,1718,1920,3
+ligue-1,angers,Angers,1516,2526,10
+ligue-1,arles,Arles,1011,1011,1
+ligue-1,auxerre,Auxerre,0607,2526,9
+ligue-1,bastia,Bastia,1213,1617,5
+ligue-1,bordeaux,Bordeaux,0607,2122,16
+ligue-1,boulogne,Boulogne,0910,0910,1
+ligue-1,brest,Brest,1011,2526,10
+ligue-1,caen,Caen,0708,1819,9
+ligue-1,clermont,Clermont,2122,2324,3
+ligue-1,dijon,Dijon,1112,2021,6
+ligue-1,evian-thonon-gaillard,Evian Thonon Gaillard,1112,1415,4
+ligue-1,grenoble,Grenoble,0809,0910,2
+ligue-1,guingamp,Guingamp,1314,1819,6
+ligue-1,le-havre,Le Havre,0809,2526,4
+ligue-1,le-mans,Le Mans,0607,0910,4
+ligue-1,lens,Lens,0607,2526,11
+ligue-1,lille,Lille,0607,2526,20
+ligue-1,lorient,Lorient,0607,2526,16
+ligue-1,lyon,Lyon,0607,2526,20
+ligue-1,marseille,Marseille,0607,2526,20
+ligue-1,metz,Metz,0708,2526,9
+ligue-1,monaco,Monaco,0607,2526,18
+ligue-1,montpellier,Montpellier,0910,2425,16
+ligue-1,nancy,Nancy,0607,1617,8
+ligue-1,nantes,Nantes,0607,2526,15
+ligue-1,nice,Nice,0607,2526,20
+ligue-1,nimes,Nimes,1819,2021,3
+ligue-1,paris-fc,Paris FC,2526,2526,1
+ligue-1,paris-sg,Paris SG,0607,2526,20
+ligue-1,reims,Reims,1213,2425,11
+ligue-1,rennes,Rennes,0607,2526,20
+ligue-1,sedan,Sedan,0607,0607,1
+ligue-1,sochaux,Sochaux,0607,1314,8
+ligue-1,st-etienne,St Etienne,0607,2425,17
+ligue-1,strasbourg,Strasbourg,0708,2526,10
+ligue-1,toulouse,Toulouse,0607,2526,18
+ligue-1,troyes,Troyes,0607,2223,6
+ligue-1,valenciennes,Valenciennes,0607,1314,8
+premier-league,arsenal,Arsenal,0607,2526,20
+premier-league,aston-villa,Aston Villa,0607,2526,17
+premier-league,birmingham,Birmingham,0708,1011,3
+premier-league,blackburn,Blackburn,0607,1112,6
+premier-league,blackpool,Blackpool,1011,1011,1
+premier-league,bolton,Bolton,0607,1112,6
+premier-league,bournemouth,Bournemouth,1516,2526,9
+premier-league,brentford,Brentford,2122,2526,5
+premier-league,brighton,Brighton,1718,2526,9
+premier-league,burnley,Burnley,0910,2526,10
+premier-league,cardiff,Cardiff,1314,1819,2
+premier-league,charlton,Charlton,0607,0607,1
+premier-league,chelsea,Chelsea,0607,2526,20
+premier-league,crystal-palace,Crystal Palace,1314,2526,13
+premier-league,derby,Derby,0708,0708,1
+premier-league,everton,Everton,0607,2526,20
+premier-league,fulham,Fulham,0607,2526,14
+premier-league,huddersfield,Huddersfield,1718,1819,2
+premier-league,hull,Hull,0809,1617,5
+premier-league,ipswich,Ipswich,2425,2425,1
+premier-league,leeds,Leeds,2021,2526,4
+premier-league,leicester,Leicester,1415,2425,10
+premier-league,liverpool,Liverpool,0607,2526,20
+premier-league,luton,Luton,2324,2324,1
+premier-league,man-city,Man City,0607,2526,20
+premier-league,man-united,Man United,0607,2526,20
+premier-league,middlesbrough,Middlesbrough,0607,1617,4
+premier-league,newcastle,Newcastle,0607,2526,18
+premier-league,norwich,Norwich,1112,2122,6
+premier-league,nottm-forest,Nott'm Forest,2223,2526,4
+premier-league,portsmouth,Portsmouth,0607,0910,4
+premier-league,qpr,QPR,1112,1415,3
+premier-league,reading,Reading,0607,1213,3
+premier-league,sheffield-united,Sheffield United,0607,2324,4
+premier-league,southampton,Southampton,1213,2425,12
+premier-league,stoke,Stoke,0809,1718,10
+premier-league,sunderland,Sunderland,0708,2526,11
+premier-league,swansea,Swansea,1112,1718,7
+premier-league,tottenham,Tottenham,0607,2526,20
+premier-league,watford,Watford,0607,2122,7
+premier-league,west-brom,West Brom,0809,2021,10
+premier-league,west-ham,West Ham,0607,2526,19
+premier-league,wigan,Wigan,0607,1213,7
+premier-league,wolves,Wolves,0910,2526,11
+serie-a,ascoli,Ascoli,0607,0607,1
+serie-a,atalanta,Atalanta,0607,2526,19
+serie-a,bari,Bari,0910,1011,2
+serie-a,benevento,Benevento,1718,2021,2
+serie-a,bologna,Bologna,0809,2526,17
+serie-a,brescia,Brescia,1011,1920,2
+serie-a,cagliari,Cagliari,0607,2526,18
+serie-a,carpi,Carpi,1516,1516,1
+serie-a,catania,Catania,0607,1314,8
+serie-a,cesena,Cesena,1011,1415,3
+serie-a,chievo,Chievo,0607,1819,12
+serie-a,como,Como,2425,2526,2
+serie-a,cremonese,Cremonese,2223,2526,2
+serie-a,crotone,Crotone,1617,2021,3
+serie-a,empoli,Empoli,0607,2425,10
+serie-a,fiorentina,Fiorentina,0607,2526,20
+serie-a,frosinone,Frosinone,1516,2324,3
+serie-a,genoa,Genoa,0708,2526,18
+serie-a,inter,Inter,0607,2526,20
+serie-a,juventus,Juventus,0708,2526,19
+serie-a,lazio,Lazio,0607,2526,20
+serie-a,lecce,Lecce,0809,2526,8
+serie-a,livorno,Livorno,0607,1314,4
+serie-a,messina,Messina,0607,0607,1
+serie-a,milan,Milan,0607,2526,20
+serie-a,monza,Monza,2223,2425,3
+serie-a,napoli,Napoli,0708,2526,19
+serie-a,novara,Novara,1112,1112,1
+serie-a,palermo,Palermo,0607,1617,10
+serie-a,parma,Parma,0607,2526,13
+serie-a,pescara,Pescara,1213,1617,2
+serie-a,pisa,Pisa,2526,2526,1
+serie-a,reggina,Reggina,0607,0809,3
+serie-a,roma,Roma,0607,2526,20
+serie-a,salernitana,Salernitana,2122,2324,3
+serie-a,sampdoria,Sampdoria,0607,2223,16
+serie-a,sassuolo,Sassuolo,1314,2526,12
+serie-a,siena,Siena,0607,1213,6
+serie-a,spal,Spal,1718,1920,3
+serie-a,spezia,Spezia,2021,2223,3
+serie-a,torino,Torino,0607,2526,17
+serie-a,udinese,Udinese,0607,2526,20
+serie-a,venezia,Venezia,2122,2425,2
+serie-a,verona,Verona,1314,2526,11
