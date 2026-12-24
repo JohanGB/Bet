@@ -1,0 +1,97 @@
+liga,openfootball,id,nombre
+premier-league,AFC Bournemouth,bournemouth,Bournemouth
+premier-league,Arsenal FC,arsenal,Arsenal
+premier-league,Aston Villa FC,aston-villa,Aston Villa
+premier-league,Brentford FC,brentford,Brentford
+premier-league,Brighton & Hove Albion FC,brighton,Brighton
+premier-league,Chelsea FC,chelsea,Chelsea
+premier-league,Coventry City FC,coventry,Coventry City
+premier-league,Crystal Palace FC,crystal-palace,Crystal Palace
+premier-league,Everton FC,everton,Everton
+premier-league,Fulham FC,fulham,Fulham
+premier-league,Hull City AFC,hull,Hull City
+premier-league,Ipswich Town FC,ipswich,Ipswich
+premier-league,Leeds United FC,leeds,Leeds
+premier-league,Liverpool FC,liverpool,Liverpool
+premier-league,Manchester City FC,man-city,Manchester City
+premier-league,Manchester United FC,man-united,Manchester United
+premier-league,Newcastle United FC,newcastle,Newcastle
+premier-league,Nottingham Forest FC,nottm-forest,Nottingham Forest
+premier-league,Sunderland AFC,sunderland,Sunderland
+premier-league,Tottenham Hotspur FC,tottenham,Tottenham
+la-liga,Athletic Club,ath-bilbao,Athletic Club
+la-liga,CA Osasuna,osasuna,Osasuna
+la-liga,Club Atlético de Madrid,ath-madrid,Atlético de Madrid
+la-liga,Deportivo Alavés,alaves,Alavés
+la-liga,Elche CF,elche,Elche
+la-liga,FC Barcelona,barcelona,Barcelona
+la-liga,Getafe CF,getafe,Getafe
+la-liga,Levante UD,levante,Levante
+la-liga,Málaga CF,malaga,Málaga
+la-liga,RC Celta de Vigo,celta,Celta
+la-liga,RC Deportivo La Coruña,la-coruna,Deportivo La Coruña
+la-liga,RCD Espanyol de Barcelona,espanol,Espanyol
+la-liga,Rayo Vallecano de Madrid,vallecano,Rayo Vallecano
+la-liga,Real Betis Balompié,betis,Betis
+la-liga,Real Madrid CF,real-madrid,Real Madrid
+la-liga,Real Racing Club de Santander,santander,Racing de Santander
+la-liga,Real Sociedad de Fútbol,sociedad,Real Sociedad
+la-liga,Sevilla FC,sevilla,Sevilla
+la-liga,Valencia CF,valencia,Valencia
+la-liga,Villarreal CF,villarreal,Villarreal
+serie-a,AC Milan,milan,Milan
+serie-a,AC Monza,monza,Monza
+serie-a,ACF Fiorentina,fiorentina,Fiorentina
+serie-a,AS Roma,roma,Roma
+serie-a,Atalanta BC,atalanta,Atalanta
+serie-a,Bologna FC 1909,bologna,Bologna
+serie-a,Cagliari Calcio,cagliari,Cagliari
+serie-a,Como 1907,como,Como
+serie-a,FC Internazionale Milano,inter,Inter
+serie-a,Frosinone Calcio,frosinone,Frosinone
+serie-a,Genoa CFC,genoa,Genoa
+serie-a,Juventus FC,juventus,Juventus
+serie-a,Parma Calcio 1913,parma,Parma
+serie-a,SS Lazio,lazio,Lazio
+serie-a,SSC Napoli,napoli,Napoli
+serie-a,Torino FC,torino,Torino
+serie-a,US Lecce,lecce,Lecce
+serie-a,US Sassuolo Calcio,sassuolo,Sassuolo
+serie-a,Udinese Calcio,udinese,Udinese
+serie-a,Venezia FC,venezia,Venezia
+bundesliga,1. FC Köln,fc-koln,Colonia
+bundesliga,1. FC Union Berlin,union-berlin,Union Berlin
+bundesliga,1. FSV Mainz 05,mainz,Mainz
+bundesliga,Bayer 04 Leverkusen,leverkusen,Leverkusen
+bundesliga,Borussia Dortmund,dortmund,Dortmund
+bundesliga,Borussia Mönchengladbach,mgladbach,Mönchengladbach
+bundesliga,Eintracht Frankfurt,ein-frankfurt,Eintracht Fráncfort
+bundesliga,FC Augsburg,augsburg,Augsburg
+bundesliga,FC Bayern München,bayern-munich,Bayern Múnich
+bundesliga,FC Schalke 04,schalke-04,Schalke 04
+bundesliga,Hamburger SV,hamburg,Hamburgo
+bundesliga,RB Leipzig,rb-leipzig,RB Leipzig
+bundesliga,SC Freiburg,freiburg,Freiburg
+bundesliga,SC Paderborn 07,paderborn,Paderborn
+bundesliga,SV 07 Elversberg,elversberg,Elversberg
+bundesliga,SV Werder Bremen,werder-bremen,Werder Bremen
+bundesliga,TSG 1899 Hoffenheim,hoffenheim,Hoffenheim
+bundesliga,VfB Stuttgart,stuttgart,Stuttgart
+ligue-1,AJ Auxerre,auxerre,Auxerre
+ligue-1,AS Monaco FC,monaco,Monaco
+ligue-1,Angers SCO,angers,Angers
+ligue-1,ES Troyes AC,troyes,Troyes
+ligue-1,FC Lorient,lorient,Lorient
+ligue-1,Le Havre AC,le-havre,Le Havre
+ligue-1,Le Mans FC,le-mans,Le Mans
+ligue-1,Lille OSC,lille,Lille
+ligue-1,OGC Nice,nice,Nice
+ligue-1,Olympique Lyonnais,lyon,Lyon
+ligue-1,Olympique de Marseille,marseille,Marsella
+ligue-1,Paris FC,paris-fc,Paris FC
+ligue-1,Paris Saint-Germain FC,paris-sg,Paris Saint-Germain
+ligue-1,RC Strasbourg Alsace,strasbourg,Strasbourg
+ligue-1,Racing Club de Lens,lens,Lens
+ligue-1,Stade Brestois 29,brest,Brest
+ligue-1,Stade Rennais FC 1901,rennes,Rennes
+ligue-1,Toulouse FC,toulouse,Toulouse
