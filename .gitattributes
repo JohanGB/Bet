@@ -1,3 +1,4 @@
 data/raw/** -text
 reports/prueba_final.md -text
 runs/prueba_final/** -text
+pronosticos/datos/** -text
