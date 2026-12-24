@@ -5,6 +5,8 @@
 Actualizado el 2026-12-24, con resultados hasta el 2026-09-20. Generado por `python -m pronosticos.correr`.
 «Ambos marcan» no superó a las frecuencias en la prueba final; se publica solo para seguirlo.
 
+Con resultados de tres meses atrás, el modelo conserva casi toda su ventaja al decir quién gana, pero en más de 2,5 goles ya no se distingue de las frecuencias ([medición](../analisis/retraso.py)).
+
 ## Inglaterra
 
 | fecha | partido | local | empate | visitante | más de 2,5 | ambos marcan |
