@@ -160,8 +160,8 @@ def test_un_candado_cerrado_no_gasta_la_corrida(ensayo, monkeypatch):
 
 
 def test_los_datos_reservados_siguen_cerrados_hoy():
-    if sello._etiqueta_existe():
-        pytest.skip("el prerregistro ya se aprobó")
+    if (datos.RAIZ / "runs/prueba_final/HECHO.json").exists():
+        pytest.skip("la prueba final ya se corrió")
     with pytest.raises(CandadoError):
         sello.abrir()
     assert not (datos.RAIZ / "runs/prueba_final").exists()

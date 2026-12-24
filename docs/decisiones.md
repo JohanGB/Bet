@@ -98,3 +98,10 @@ Cambios y precisiones posteriores al cierre del protocolo, con fecha y motivo.
     momento de la temporada: los partidos parejos traen más tarjetas (4,45 de promedio en el quinto más
     parejo y 3,83 en el más desigual), y el modelo de conteo no lo tenía en cuenta.
 29. **El sello compara la versión menor de Python** (3.13) y la versión exacta de las bibliotecas.
+
+## 24-dic-2026 (fase 7)
+
+30. **Aprobación:** el autor creó la etiqueta `prerregistro-final` sobre `c6b9cf7`. El candado verificó código, datos,
+    configuración y versiones antes de abrir. Corrida única, sin errores; el resultado se guardó en git antes de leerlo.
+31. **Union Berlin–Bochum** (14-dic-2024, 0-2 asignado) entró en la prueba. Debió salir según el punto 4, y no se vio
+    antes porque los resultados estaban cerrados. No se repite la prueba; sin él los veredictos no cambian.

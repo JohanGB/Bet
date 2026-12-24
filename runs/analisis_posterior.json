@@ -1,0 +1,42 @@
+{
+ "1x2": {
+  "b0": 1.0762521634546753,
+  "reciente": 1.076850154409749,
+  "modelo": 0.9846713387768921,
+  "mejora_vs_reciente_pct": 8.560041084210345,
+  "p_vs_reciente": 3.272890526006665e-26,
+  "p_sin_el_partido_asignado": 5.570154521622553e-25
+ },
+ "goles": {
+  "b0": 0.6892502256067994,
+  "reciente": 0.6880073627277193,
+  "modelo": 0.6771452515645643,
+  "mejora_vs_reciente_pct": 1.5787783316868031,
+  "p_vs_reciente": 0.0005872894286012408,
+  "p_sin_el_partido_asignado": 0.007787591579438586
+ },
+ "ambos_marcan": {
+  "b0": 0.6900369603028501,
+  "reciente": 0.6886646433726616,
+  "modelo": 0.6860819458166332,
+  "mejora_vs_reciente_pct": 0.3750297885745879,
+  "p_vs_reciente": 0.13286308696105192,
+  "p_sin_el_partido_asignado": 0.1787481791514204
+ },
+ "corners": {
+  "b0": 0.6860989024357944,
+  "reciente": 0.6781715461015961,
+  "modelo": 0.6724931907232571,
+  "mejora_vs_reciente_pct": 0.8373036897493802,
+  "p_vs_reciente": 0.20417058968810137,
+  "p_sin_el_partido_asignado": 0.018696825409551934
+ },
+ "tarjetas": {
+  "b0": 0.6910904963418066,
+  "reciente": 0.6683750663909019,
+  "modelo": 0.6489182122758346,
+  "mejora_vs_reciente_pct": 2.911068215056356,
+  "p_vs_reciente": 0.00932890239505308,
+  "p_sin_el_partido_asignado": 6.997298731489794e-11
+ }
+}

@@ -1,0 +1,325 @@
+{
+ "temporadas": [
+  "2425",
+  "2526"
+ ],
+ "partidos": 3504,
+ "mercados": {
+  "1x2": {
+   "modelo": "gbm",
+   "partidos": 3504,
+   "b0": {
+    "log_loss": 1.0762521633095241,
+    "brier": 0.6515455724585701,
+    "rps": 0.2313912184675386
+   },
+   "campeon": {
+    "log_loss": 0.9846713386534318,
+    "brier": 0.5867659665916974,
+    "rps": 0.20022280177426058
+   },
+   "mejora_pct": 8.509234896632133,
+   "p": 6.053964722185918e-25,
+   "fechas": 363,
+   "pendientes": {
+    "L": 1.0605755138653308,
+    "E": 0.965702294331241,
+    "V": 0.9999477629701985
+   },
+   "por_liga": {
+    "b0": {
+     "bundesliga": 1.08197,
+     "la-liga": 1.0595,
+     "ligue-1": 1.0614,
+     "premier-league": 1.0829,
+     "serie-a": 1.09372
+    },
+    "campeon": {
+     "bundesliga": 0.98913,
+     "la-liga": 0.96987,
+     "ligue-1": 0.98219,
+     "premier-league": 1.00737,
+     "serie-a": 0.97519
+    },
+    "partidos": {
+     "la-liga": 760,
+     "premier-league": 760,
+     "serie-a": 760,
+     "ligue-1": 612,
+     "bundesliga": 612
+    }
+   },
+   "por_temporada": {
+    "b0": {
+     "2425": 1.08061,
+     "2526": 1.07189
+    },
+    "campeon": {
+     "2425": 0.98142,
+     "2526": 0.98793
+    },
+    "partidos": {
+     "2425": 1752,
+     "2526": 1752
+    }
+   },
+   "p_holm": 3.0269823610929592e-24,
+   "veredicto": "supera las frecuencias"
+  },
+  "goles": {
+   "modelo": "gbm",
+   "partidos": 3504,
+   "b0": {
+    "log_loss": 0.6892502256986265,
+    "brier": 0.49612505095005754
+   },
+   "campeon": {
+    "log_loss": 0.6771452512825842,
+    "brier": 0.48445003550647486
+   },
+   "mejora_pct": 1.7562525139215857,
+   "p": 0.007734004634761668,
+   "fechas": 363,
+   "pendientes": {
+    "no": 0.9484597274106713,
+    "si": 0.9484597274106713
+   },
+   "por_liga": {
+    "b0": {
+     "bundesliga": 0.66934,
+     "la-liga": 0.69313,
+     "ligue-1": 0.6999,
+     "premier-league": 0.6887,
+     "serie-a": 0.69338
+    },
+    "campeon": {
+     "bundesliga": 0.64704,
+     "la-liga": 0.67774,
+     "ligue-1": 0.6779,
+     "premier-league": 0.68472,
+     "serie-a": 0.69261
+    },
+    "partidos": {
+     "la-liga": 760,
+     "premier-league": 760,
+     "serie-a": 760,
+     "ligue-1": 612,
+     "bundesliga": 612
+    }
+   },
+   "por_temporada": {
+    "b0": {
+     "2425": 0.6905,
+     "2526": 0.688
+    },
+    "campeon": {
+     "2425": 0.67456,
+     "2526": 0.67973
+    },
+    "partidos": {
+     "2425": 1752,
+     "2526": 1752
+    }
+   },
+   "p_holm": 0.023202013904285,
+   "veredicto": "supera las frecuencias"
+  },
+  "ambos_marcan": {
+   "modelo": "dixon_coles",
+   "partidos": 3504,
+   "b0": {
+    "log_loss": 0.6900369603085003,
+    "brier": 0.4969010344623091
+   },
+   "campeon": {
+    "log_loss": 0.6860819458622441,
+    "brier": 0.49297785112211834
+   },
+   "mejora_pct": 0.5731597977719827,
+   "p": 0.17801323976951006,
+   "fechas": 363,
+   "pendientes": {
+    "no": 0.7196528445346101,
+    "si": 0.7196528445346103
+   },
+   "por_liga": {
+    "b0": {
+     "bundesliga": 0.67713,
+     "la-liga": 0.69184,
+     "ligue-1": 0.69294,
+     "premier-league": 0.6898,
+     "serie-a": 0.69653
+    },
+    "campeon": {
+     "bundesliga": 0.67472,
+     "la-liga": 0.68676,
+     "ligue-1": 0.68885,
+     "premier-league": 0.68395,
+     "serie-a": 0.69445
+    },
+    "partidos": {
+     "la-liga": 760,
+     "premier-league": 760,
+     "serie-a": 760,
+     "ligue-1": 612,
+     "bundesliga": 612
+    }
+   },
+   "por_temporada": {
+    "b0": {
+     "2425": 0.69052,
+     "2526": 0.68955
+    },
+    "campeon": {
+     "2425": 0.68466,
+     "2526": 0.68751
+    },
+    "partidos": {
+     "2425": 1752,
+     "2526": 1752
+    }
+   },
+   "p_holm": 0.17801323976951006,
+   "veredicto": "no confirmado"
+  },
+  "corners": {
+   "modelo": "total_nb",
+   "partidos": 3503,
+   "b0": {
+    "log_loss": 0.6860989023911632,
+    "brier": 0.4929807911551996
+   },
+   "campeon": {
+    "log_loss": 0.6724931908659325,
+    "brier": 0.47979326389015503
+   },
+   "mejora_pct": 1.9830539704717043,
+   "p": 0.018696830825734926,
+   "fechas": 363,
+   "pendientes": {
+    "no": 0.9827702598679067,
+    "si": 0.9827702598679067
+   },
+   "por_liga": {
+    "b0": {
+     "bundesliga": 0.69267,
+     "la-liga": 0.6994,
+     "ligue-1": 0.69,
+     "premier-league": 0.69296,
+     "serie-a": 0.65751
+    },
+    "campeon": {
+     "bundesliga": 0.69017,
+     "la-liga": 0.67778,
+     "ligue-1": 0.69314,
+     "premier-league": 0.68985,
+     "serie-a": 0.61901
+    },
+    "partidos": {
+     "la-liga": 760,
+     "premier-league": 760,
+     "serie-a": 760,
+     "ligue-1": 612,
+     "bundesliga": 611
+    }
+   },
+   "por_temporada": {
+    "b0": {
+     "2425": 0.68757,
+     "2526": 0.68463
+    },
+    "campeon": {
+     "2425": 0.67503,
+     "2526": 0.66996
+    },
+    "partidos": {
+     "2526": 1752,
+     "2425": 1751
+    }
+   },
+   "p_holm": 0.03739366165146985,
+   "veredicto": "supera las frecuencias"
+  },
+  "tarjetas": {
+   "modelo": "gbm",
+   "partidos": 3503,
+   "b0": {
+    "log_loss": 0.691090496144438,
+    "brier": 0.4979558545744683
+   },
+   "campeon": {
+    "log_loss": 0.648918212231759,
+    "brier": 0.4576013280362814
+   },
+   "mejora_pct": 6.102280981717467,
+   "p": 6.997300296624405e-11,
+   "fechas": 363,
+   "pendientes": {
+    "no": 1.1505243244521643,
+    "si": 1.1505243244521643
+   },
+   "por_liga": {
+    "b0": {
+     "bundesliga": 0.68838,
+     "la-liga": 0.66212,
+     "ligue-1": 0.6871,
+     "premier-league": 0.71001,
+     "serie-a": 0.70653
+    },
+    "campeon": {
+     "bundesliga": 0.68229,
+     "la-liga": 0.61611,
+     "ligue-1": 0.65915,
+     "premier-league": 0.66995,
+     "serie-a": 0.62562
+    },
+    "partidos": {
+     "la-liga": 760,
+     "premier-league": 760,
+     "serie-a": 760,
+     "ligue-1": 612,
+     "bundesliga": 611
+    }
+   },
+   "por_temporada": {
+    "b0": {
+     "2425": 0.69242,
+     "2526": 0.68976
+    },
+    "campeon": {
+     "2425": 0.65012,
+     "2526": 0.64771
+    },
+    "partidos": {
+     "2526": 1752,
+     "2425": 1751
+    }
+   },
+   "p_holm": 2.798920118649762e-10,
+   "veredicto": "supera las frecuencias"
+  }
+ },
+ "descriptivo": {
+  "goles": {
+   "lineas_secundarias": {
+    "abajo": 0.5285069439056154,
+    "arriba": 0.5990170295985507
+   },
+   "conteo_completo": 1.8647694376684467
+  },
+  "corners": {
+   "lineas_secundarias": {
+    "abajo": 0.6731206311656399,
+    "arriba": 0.6172948575115391
+   },
+   "conteo_completo": 2.617269200535989
+  },
+  "tarjetas": {
+   "lineas_secundarias": {
+    "abajo": 0.6066851161830891,
+    "arriba": 0.5937953751450522
+   },
+   "conteo_completo": 2.1644422189472077
+  }
+ }
+}
