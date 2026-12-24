@@ -23,7 +23,9 @@ pronostica el siguiente partido de cada equipo y califica los que ya se jugaron:
 Usa los mismos modelos que pasaron la prueba final, protegidos con sus huellas SHA-256: si algo de ellos cambia, no corre.
 
 **Límite importante: los datos llegan con retraso.** La fuente abierta de la temporada en curso trae solo goles y, al 24-dic-2026, resultados
-hasta el 20-sep-2026. Los pronósticos se rehacen, hasta el día anterior al partido, en cuanto llegan resultados nuevos.
+hasta el 20-sep-2026. Medido en 443 partidos de diez temporadas con ese mismo retraso
+([`analisis/retraso.py`](analisis/retraso.py)): al decir quién gana, la ventaja sobre las frecuencias baja apenas de 9,8 % a
+9,0 %; en más de 2,5 goles baja de 1,7 % a 0,5 % y ya no se distingue de ellas. Los pronósticos se rehacen, hasta el día anterior al partido, en cuanto llegan resultados nuevos.
 Córners y tarjetas no se pronostican en vivo, porque esa fuente no permitiría calificarlos.
 
 ## Resultado de la prueba final

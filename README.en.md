@@ -24,7 +24,9 @@ It uses the very models that went through the final test, protected by their SHA
 changes, it does not run.
 
 **Main limit: the data arrives late.** The open source for the current season has goals only and, as of 24 Dec 2026, results
-up to 20 Sep 2026. Forecasts are redone, up to the day before the match, as soon as new results arrive.
+up to 20 Sep 2026. Measured on 443 matches from ten seasons with that same delay
+([`analisis/retraso.py`](analisis/retraso.py)): on who wins, the advantage over the frequencies only falls from 9.8 % to
+9.0 %; on more than 2.5 goals it falls from 1.7 % to 0.5 % and can no longer be told apart from them. Forecasts are redone, up to the day before the match, as soon as new results arrive.
 Corners and cards are not forecast live, because that source would not allow them to be graded.
 
 ## Final test result

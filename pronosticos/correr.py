@@ -98,7 +98,9 @@ def reporte(r: pd.DataFrame, repaso: dict, hoy: pd.Timestamp) -> str:
     s = ["# Pronósticos de los próximos partidos", "",
          "> No es asesoría de apuestas. Son probabilidades: un favorito de 60 % pierde o empata 4 de cada 10 veces.", "",
          f"Actualizado el {hoy:%Y-%m-%d}, con resultados hasta el {hasta}. Generado por `python -m pronosticos.correr`.",
-         "«Ambos marcan» no superó a las frecuencias en la prueba final; se publica solo para seguirlo.", ""]
+         "«Ambos marcan» no superó a las frecuencias en la prueba final; se publica solo para seguirlo.", "",
+         "Con resultados de tres meses atrás, el modelo conserva casi toda su ventaja al decir quién gana, pero en más de 2,5 "
+         "goles ya no se distingue de las frecuencias ([medición](../analisis/retraso.py)).", ""]
     for liga, nombre in LIGAS.items():
         x = vienen[vienen.liga == liga]
         if len(x):
