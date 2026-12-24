@@ -95,7 +95,7 @@ def _balance_md(b: dict) -> list[str]:
 def reporte(r: pd.DataFrame, repaso: dict, hoy: pd.Timestamp) -> str:
     vienen = r[pd.to_datetime(r.fecha) > hoy]
     hasta = vienen.resultados_hasta.max()
-    s = ["# Pronósticos de los próximos partidos", "",
+    s = ["# Bet: pronósticos de los próximos partidos", "",
          "> No es asesoría de apuestas. Son probabilidades: un favorito de 60 % pierde o empata 4 de cada 10 veces.", "",
          f"Actualizado el {hoy:%Y-%m-%d}, con resultados hasta el {hasta}. Generado por `python -m pronosticos.correr`.",
          "«Ambos marcan» no superó a las frecuencias en la prueba final; se publica solo para seguirlo.", "",

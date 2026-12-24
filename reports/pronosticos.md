@@ -1,4 +1,4 @@
-# Pronósticos de los próximos partidos
+# Bet: pronósticos de los próximos partidos
 
 > No es asesoría de apuestas. Son probabilidades: un favorito de 60 % pierde o empata 4 de cada 10 veces.
 

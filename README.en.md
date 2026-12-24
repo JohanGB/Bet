@@ -1,10 +1,10 @@
-# Football match probabilities
+# Bet: football match probabilities
 
-[Español](README.md) · **English** · [Portfolio page](https://johangb.github.io/en/projects/futbol.html)
+[Español](README.md) · **English** · [Portfolio page](https://johangb.github.io/en/projects/bet.html)
 
 [![tests](https://github.com/JohanGB/futbol/actions/workflows/pruebas.yml/badge.svg)](https://github.com/JohanGB/futbol/actions/workflows/pruebas.yml) [![forecasts](https://github.com/JohanGB/futbol/actions/workflows/pronosticos.yml/badge.svg)](https://github.com/JohanGB/futbol/actions/workflows/pronosticos.yml)
 
-**[See the forecasts for the coming matches](https://johangb.github.io/demo/futbol.html?en)**
+**[See the forecasts for the coming matches](https://johangb.github.io/demo/bet.html?en)**
 
 ![The story of the project: what it is, how it works and where it got to](docs/historia.en.png)
 
