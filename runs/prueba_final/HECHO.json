@@ -1,0 +1,8 @@
+{
+ "fin": "2026-12-24T18:54:48+00:00",
+ "sha256": {
+  "runs/prueba_final/resultado.json": "57904b9dcc2333aecbcfb58932875fdae245408000ce7544f0d6ee66d40d7301",
+  "runs/prueba_final/pronosticos.csv.gz": "b422f1d174a522271501e488ef4927d9ad5a91d91b6d22374ac559753730bc1e",
+  "reports/prueba_final.md": "efb17ade8f87acadc2e073bacf9442df07cea3b0ef063b680170ca5b4ab632b6"
+ }
+}
