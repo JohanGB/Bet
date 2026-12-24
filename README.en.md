@@ -2,7 +2,7 @@
 
 [Español](README.md) · **English** · [Portfolio page](https://johangb.github.io/en/projects/bet.html)
 
-[![tests](https://github.com/JohanGB/futbol/actions/workflows/pruebas.yml/badge.svg)](https://github.com/JohanGB/futbol/actions/workflows/pruebas.yml) [![forecasts](https://github.com/JohanGB/futbol/actions/workflows/pronosticos.yml/badge.svg)](https://github.com/JohanGB/futbol/actions/workflows/pronosticos.yml)
+[![tests](https://github.com/JohanGB/Bet/actions/workflows/pruebas.yml/badge.svg)](https://github.com/JohanGB/Bet/actions/workflows/pruebas.yml) [![forecasts](https://github.com/JohanGB/Bet/actions/workflows/pronosticos.yml/badge.svg)](https://github.com/JohanGB/Bet/actions/workflows/pronosticos.yml)
 
 **[See the forecasts for the coming matches](https://johangb.github.io/demo/bet.html?en)**
 
