@@ -9,6 +9,8 @@ from __future__ import annotations
 
 import argparse
 import json
+import time
+import urllib.error
 import urllib.request
 from datetime import datetime, timezone
 
@@ -25,13 +27,25 @@ REPORTE = datos.RAIZ / "reports" / "pronosticos.md"
 WEB = datos.RAIZ / "pronosticos" / "web.json"
 
 
+def traer(url: str, espera: float = 20, intentos: int = 5) -> bytes:
+    """Descarga con reintentos: el servidor a veces responde 503 o 429 cuando está lleno."""
+    for i in range(intentos):
+        try:
+            with urllib.request.urlopen(url, timeout=60) as x:
+                return x.read()
+        except urllib.error.URLError as e:                # HTTPError es una de sus subclases
+            codigo = getattr(e, "code", None)
+            if i == intentos - 1 or (codigo is not None and codigo < 500 and codigo != 429):
+                raise                                     # un 404 no se arregla esperando
+            time.sleep(espera * 2 ** i)
+
+
 def descargar() -> bool:
     """Trae el calendario. Devuelve si algo cambió."""
     cambio = False
     for liga, clave in calendario.CLAVES.items():
         s = calendario.TEMPORADA
-        with urllib.request.urlopen(URL.format(s[:2], s[2:], clave), timeout=60) as x:
-            nuevo = x.read()
+        nuevo = traer(URL.format(s[:2], s[2:], clave))
         calendario.leer(liga, json.loads(nuevo))          # si no se entiende, falla antes de reemplazar
         ruta = calendario.ruta(liga)
         ruta.parent.mkdir(parents=True, exist_ok=True)

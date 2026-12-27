@@ -138,3 +138,34 @@ def test_el_registro_publicado_es_valido():
     assert np.allclose(r[registro.P["1x2"]].astype(float).sum(axis=1), 1, atol=2e-4)
     web = json.loads((datos.RAIZ / "pronosticos" / "web.json").read_text(encoding="utf-8"))
     assert [x["partido"] for x in web["partidos"]] == r.partido.tolist()
+
+
+def test_la_descarga_reintenta_solo_lo_pasajero(monkeypatch):
+    import io
+    import urllib.error
+
+    import pytest
+
+    from pronosticos import correr
+
+    def servidor(codigos):
+        pedidos = []
+
+        def abrir(url, timeout):
+            pedidos.append(url)
+            if len(pedidos) <= len(codigos):
+                raise urllib.error.HTTPError(url, codigos[len(pedidos) - 1], "x", None, None)
+            return io.BytesIO(b"{}")
+        monkeypatch.setattr(correr.urllib.request, "urlopen", abrir)
+        return pedidos
+
+    pedidos = servidor([503, 429])
+    assert correr.traer("u", espera=0) == b"{}" and len(pedidos) == 3
+    pedidos = servidor([404])
+    with pytest.raises(urllib.error.HTTPError):
+        correr.traer("u", espera=0)
+    assert len(pedidos) == 1
+    pedidos = servidor([503] * 9)
+    with pytest.raises(urllib.error.HTTPError):
+        correr.traer("u", espera=0)
+    assert len(pedidos) == 5
