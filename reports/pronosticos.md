@@ -2,7 +2,7 @@
 
 > No es asesoría de apuestas. Son probabilidades: un favorito de 60 % pierde o empata 4 de cada 10 veces.
 
-Actualizado el 2026-12-27, con resultados hasta el 2026-09-20. Generado por `python -m pronosticos.correr`.
+Actualizado el 2026-12-29, con resultados hasta el 2026-09-20. Generado por `python -m pronosticos.correr`.
 «Ambos marcan» no superó a las frecuencias en la prueba final; se publica solo para seguirlo.
 
 Con resultados de tres meses atrás, el modelo conserva casi toda su ventaja al decir quién gana, pero en más de 2,5 goles ya no se distingue de las frecuencias ([medición](../analisis/retraso.py)).
@@ -11,9 +11,6 @@ Con resultados de tres meses atrás, el modelo conserva casi toda su ventaja al 
 
 | fecha | partido | local | empate | visitante | más de 2,5 | ambos marcan |
 |---|---|---|---|---|---|---|
-| 2026-12-29 | Everton – Manchester City | 15 % | 22 % | 63 % | 56 % | 52 % |
-| 2026-12-29 | Hull City – Leeds | 38 % | 32 % | 31 % | 49 % | 55 % |
-| 2026-12-29 | Tottenham – Brighton | 30 % | 29 % | 41 % | 57 % | 61 % |
 | 2026-12-30 | Aston Villa – Liverpool | 29 % | 26 % | 44 % | 58 % | 61 % |
 | 2026-12-30 | Coventry City – Brentford | 18 % | 24 % | 59 % | 54 % | 56 % |
 | 2026-12-30 | Crystal Palace – Bournemouth | 30 % | 30 % | 40 % | 53 % | 55 % |
@@ -21,6 +18,8 @@ Con resultados de tres meses atrás, el modelo conserva casi toda su ventaja al 
 | 2026-12-30 | Ipswich – Chelsea | 17 % | 23 % | 60 % | 60 % | 60 % |
 | 2026-12-30 | Manchester United – Sunderland | 52 % | 27 % | 22 % | 54 % | 54 % |
 | 2026-12-30 | Newcastle – Nottingham Forest | 46 % | 28 % | 26 % | 56 % | 57 % |
+| 2027-01-01 | Leeds – Everton | 39 % | 32 % | 29 % | 46 % | 52 % |
+| 2027-01-03 | Manchester City – Tottenham | 71 % | 18 % | 11 % | 66 % | 59 % |
 
 ## España
 

@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-27",
+ "actualizado": "2026-12-29",
  "ligas": {
   "premier-league": "Inglaterra",
   "la-liga": "España",
@@ -389,6 +389,25 @@
    "goles_visitante": null
   },
   {
+   "partido": "premier-league/2627/leeds/everton",
+   "liga": "premier-league",
+   "fecha": "2027-01-01",
+   "hora": "20:00",
+   "local": "Leeds",
+   "visitante": "Everton",
+   "hecho": "2026-12-29",
+   "resultados_hasta": "2026-09-20",
+   "p_local": 0.3917,
+   "p_empate": 0.3156,
+   "p_visitante": 0.2927,
+   "p_mas_25": 0.4608,
+   "p_ambos": 0.5176,
+   "goles_esp_local": 1.27,
+   "goles_esp_visitante": 1.05,
+   "goles_local": null,
+   "goles_visitante": null
+  },
+  {
    "partido": "ligue-1/2627/brest/marseille",
    "liga": "ligue-1",
    "fecha": "2027-01-02",
@@ -746,6 +765,25 @@
    "p_ambos": 0.5996,
    "goles_esp_local": 1.33,
    "goles_esp_visitante": 1.67,
+   "goles_local": null,
+   "goles_visitante": null
+  },
+  {
+   "partido": "premier-league/2627/man-city/tottenham",
+   "liga": "premier-league",
+   "fecha": "2027-01-03",
+   "hora": "16:30",
+   "local": "Manchester City",
+   "visitante": "Tottenham",
+   "hecho": "2026-12-29",
+   "resultados_hasta": "2026-09-20",
+   "p_local": 0.713,
+   "p_empate": 0.1772,
+   "p_visitante": 0.1098,
+   "p_mas_25": 0.6577,
+   "p_ambos": 0.591,
+   "goles_esp_local": 2.46,
+   "goles_esp_visitante": 0.92,
    "goles_local": null,
    "goles_visitante": null
   },
